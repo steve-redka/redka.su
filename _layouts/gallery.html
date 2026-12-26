@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% assign works = site.data.works | where_exp: "w", "w.hidden != true" %}
+{% if page.category %}{% assign works = works | where_exp: "w", "w.categories contains page.category" %}{% endif %}
+{% if page.tag %}{% assign works = works | where_exp: "w", "w.tags contains page.tag" %}{% endif %}
+{% assign works = works | sort: "year", "first" | reverse %}
+<div class="head">
+  <h1>{{ page.title }}</h1>
+  <p>Работ: {{ works.size }}</p>
+</div>
+{% if page.category %}<ul class="cats">{% for c in site.data.categories %}
+  <li><a href="{{ '/gallery/' | append: c.id | append: '/' | relative_url }}"{% if c.id == page.category %} aria-current="page"{% endif %}>{{ c.title }}</a></li>{% endfor %}
+</ul>{% endif %}
+<div class="wall">
+{% for w in works %}{% assign d = site.data.dims[w.id] %}
+<figure id="{{ w.id }}" style="--r:{{ d[0] | times: 1.0 | divided_by: d[1] | round: 3 }}">
+  <a href="{{ '/assets/works/' | append: w.id | append: '.jpg' | relative_url }}"><img src="{{ '/assets/thumbs/' | append: w.id | append: '.jpg' | relative_url }}" width="{{ d[0] }}" height="{{ d[1] }}" alt="{{ w.title | escape }}" loading="lazy"></a>
+  <figcaption><b>{{ w.title | escape }}</b>
+  <span>{% assign sep = "" %}{% if w.material %}{{ w.material }}{% assign sep = ", " %}{% endif %}{% if w.size %}{{ sep }}{{ w.size }}{% assign sep = ", " %}{% endif %}{% if w.year %}{{ sep }}{{ w.year }}{% endif %}</span>
+  {% unless page.tag %}{% for t in w.tags %}<a class="tag" href="{{ '/tags/v-nalichii/' | relative_url }}">{{ t }}</a>{% endfor %}{% endunless %}</figcaption>
+</figure>{% endfor %}
+</div>
+<dialog class="view" aria-label="Просмотр работы">
+  <img alt=""><p></p>
+  <button class="prev" aria-label="Предыдущая">‹</button><button class="next" aria-label="Следующая">›</button><button class="close" aria-label="Закрыть">×</button>
+</dialog>
+<script src="{{ '/assets/js/gallery.js' | relative_url }}" defer></script>

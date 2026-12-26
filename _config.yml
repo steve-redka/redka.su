@@ -1,0 +1,10 @@
+title: Николай Редька
+description: Живопись Николая Редьки. Севастополь, море, корабли, фантастика, коты.
+url: https://redka.su
+lang: ru
+exclude: [raw, scripts, vendor, Gemfile, Gemfile.lock, README.md]
+defaults:
+  - scope: { path: "gallery" }
+    values: { layout: gallery }
+  - scope: { path: "tags" }
+    values: { layout: gallery }

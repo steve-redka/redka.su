@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<h1 class="sr">Живопись Николая Редьки</h1>
+<div class="folders">
+{% for c in site.data.categories %}
+{% assign works = site.data.works | where_exp: "w", "w.hidden != true" | where_exp: "w", "w.categories contains c.id" | sort: "year", "first" | reverse %}
+{% assign cover = c.cover | default: works[0].id %}
+<a href="{{ '/gallery/' | append: c.id | append: '/' | relative_url }}">
+  <img src="{{ '/assets/works/' | append: cover | append: '.jpg' | relative_url }}" alt="">
+  <h2>{{ c.title }}</h2><p>Работ: {{ works.size }}</p>
+</a>
+{% endfor %}
+</div>

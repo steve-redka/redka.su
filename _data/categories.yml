@@ -1,0 +1,6 @@
+# cover: id of a work from works.yml; empty = first work in the category
+- { id: korabli, title: Корабли, cover: }
+- { id: sevastopol, title: Севастополь, cover: }
+- { id: fantastika, title: Фантастика, cover: }
+- { id: koty, title: Коты, cover: }
+- { id: natyurmorty, title: Натюрморты, cover: }

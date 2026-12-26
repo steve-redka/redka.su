@@ -1,0 +1,5085 @@
+- id: belaya-vaza-rapany
+  title: Белая ваза, рапаны
+  material: холст, масло
+  size: 60×80 см
+  year: 2008
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Белая ваза, рапаны. ХМ 60х80 см .2008г.  .jpg'
+
+- id: belchonok-s-ogurchikom
+  title: Белчонок с огурчиком
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [natyurmorty, koty]
+  tags: []
+  source: ' Натюрморты/ Белчонок с огурчиком. ХМ 40х30 см, 2012 г.   .JPG'
+
+- id: belye-rozy
+  title: Белые розы
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Белые розы хм 40х50 см. 2009 г.   .jpg'
+
+- id: binokl
+  title: Бинокль
+  material: холст, масло
+  size: 40×50 см
+  year: 2016
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Бинокль ХМ40х50 см, 2016 г.  .JPG'
+
+- id: borsch-brynza-salo
+  title: Борщ Брынза, Сало...
+  material: холст, масло
+  size: 50×100 см
+  year: 2012
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Борщ Брынза, Сало... ХМ 50х100 см 2012 г.   .JPG'
+
+- id: buterbrod-s-ikroy
+  title: Бутерброд с Икрой
+  material: холст, масло
+  size: 20×40 см
+  year: 2012
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Бутерброд с Икрой. Хм 20х40 см. 2012 г.  .jpg'
+
+- id: v-lyubimom-podvale
+  title: В Любимом подвале
+  material: холст, масло
+  size: 40×30 см
+  year: 2015
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ В Любимом подвале. ХМ 40х30 см, 2015 г.  .jpg'
+
+- id: v-kayute-u-shkipera
+  title: В каюте у шкипера
+  material: холст, масло
+  size: 50×50 см
+  year: 2015
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ В каюте у шкипера. ХМ 50х50 см, 2015.   .jpg'
+
+- id: vishenki-tsvetochki
+  title: Вишенки, цветочки
+  material: холст, масло
+  size: 30×20 см
+  year: 2017
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Вишенки, цветочки. ХМ30х20 см, 2017 г.  .jpg'
+  review: 'другая подпись к этой же картине: Розочки.ХМ 20х15 см. 2011 Г.'
+
+- id: zelenaya-kerosinka
+  title: Зелёная керосинка
+  material: холст, масло
+  size: 30×40 см
+  year: 2018
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Зелёная керосинка.ХМ 30х40 см, 2018 г.  .JPG'
+
+- id: zolotoy-klyuchik
+  title: Золотой Ключик
+  material: холст, масло
+  size: 40×30 см
+  year: 2021
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Золотой Ключик. Хм 40х30 см. 2021 г.  .JPG'
+
+- id: ikra-krasnaya
+  title: Икра Красная
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Икра Красная. ХМ 40х30 см. 2014 г.   .JPG'
+
+- id: italyanskaya-skripka-setry-lyudki
+  title: Итальянская скрипка сетры людки
+  material: холст, масло
+  size: 100×70 см
+  year: 2012
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Итальянская скрипка сетры людки. Хм 100х70 см, 2012 г.  .jpg'
+
+- id: kartoshechka-gribochki-salo
+  title: Картошечка, грибочки, сало...
+  material: холст, масло
+  size: 50×100 см
+  year: 2012
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Картошечка, грибочки, сало... ХМ 50х100 см 2012 г.   .JPG'
+
+- id: krasnye-rozy
+  title: Красные розы
+  material: холст, масло
+  size: 60×30 см
+  year: 2012
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Красные розы, ХМ 60х30 см. 2012 г.   .JPG'
+  review: 'другая подпись к этой же картине: Розочки аленькие. ХМ 80х40 см, 2012 г.'
+
+- id: krymskaya-siren
+  title: Крымская сирень
+  material: холст, масло
+  size: 50×40 см
+  year: 2024
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Крымская сирень ХМ 50х40 см, 2024 г.  .jpg'
+
+- id: midii-i-sultanka
+  title: Мидии и Султанка
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Мидии и Султанка. ХМ 30х40 см, 2013 г.  .JPG'
+
+- id: oldevochka
+  title: Олдёвочка
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [natyurmorty, fantastika]
+  tags: []
+  source: ' Натюрморты/ Олдёвочка. ХМ 40х30 см, 2013 г.  .JPG'
+
+- id: raki-i-pivo
+  title: Раки и пиво
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Раки и пиво. ХМ 2008 г, 30х40 см.   .jpg'
+
+- id: rozovyy-kuvshin
+  title: Розовый кувшин
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Розовый кувшин. ХМ 40х30 см, 2013 г.  .JPG'
+
+- id: salo-i-pervak
+  title: Сало и Первак
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Сало и Первак. ХМ30х 40 см. 2013 г.  .JPG'
+
+- id: serebryannaya-vaza
+  title: Серебрянная ваза
+  material: холст, масло
+  size: 50×40 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Серебрянная ваза. Хм 50х40 см. 2013 г.   .JPG'
+
+- id: sinee-steklo
+  title: Синее стекло
+  material: холст, масло
+  size: 50×35 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Синее стекло ХМ 50х35 см, 2013 г.  .JPG'
+
+- id: sinyaya-viza
+  title: Синяя виза
+  material: холст, масло
+  size: 70×50 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Синяя виза. ХМ 70х50 см. 2013 г.  .JPG'
+
+- id: skripka-fragment
+  title: Скрипка, фрагмент
+  material: холст, масло
+  size: 60×80 см
+  year: 2006
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Скрипка, фрагмент. хМ 60х80 см, 2006 г.  .jpg'
+
+- id: smorodina-i-vinograd
+  title: Смородина и виноград
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Смородина и виноград. ХМ 40х30 см. 2013 г.   .JPG'
+
+- id: syr-i-vino
+  title: Сыр и Вино
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Сыр и Вино Хм 40х30 см, 2013 г.   .JPG'
+
+- id: sytyy-uzhin
+  title: Сытый ужин
+  material: холст, масло
+  size: 65×80 см
+  year: 2003
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Сытый ужин. ХМ 65х80 см. 2003г.  .jpg'
+
+- id: tak-nachinaetsya-put-k-zvezdam
+  title: Так начинается путь к Звёздам
+  material: холст, масло
+  size: 100×75 см
+  year: 2019
+  categories: [natyurmorty, fantastika]
+  tags: []
+  source: ' Натюрморты/ Так начинается путь к Звёздам. ХМ 100х75 см, 2019 г.  .jpg'
+  review: 'другая подпись к этой же картине: Так начинается путь звёздам. хМ 75х100 см. 2018 г.'
+
+- id: transportir-i-chernilnitsa
+  title: Транспортир и чернильница
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Транспортир и чернильница. ХМ 40х30 см, 2014 г.   .JPG'
+
+- id: u-khudozhnika-pokhischena-v-2011-g
+  title: У Художника. Похищена в 2011 г
+  material: холст, масло
+  size: 70×100 см
+  year: 2011
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У Художника. Похищена в 2011 г. ХМ 70х100 см, 2011 г.  .jpg'
+  review: в названии пометка о похищении
+
+- id: u-tsiryulnika
+  title: У Цирюльника
+  material: холст, масло
+  size: 40×60 см
+  year: 2005
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У Цирюльника. ХМ 40х60 см. 2005 г.   .jpg'
+
+- id: u-shkipera
+  title: У Шкипера
+  material: холст, масло
+  size: 75×100 см
+  year: 2022
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У Шкипера ХМ 75х100см, 2022 г.  .JPG'
+
+- id: u-kap-3
+  title: У кап-3
+  material: холст, масло
+  size: null
+  year: 2004
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У кап-3. ХМ 100х700, 2004 г  .jpg'
+  review: размер не указан или с опечаткой
+
+- id: u-pisatelya
+  title: У писателя
+  material: null
+  size: null
+  year: null
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У писателя.JPG'
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: u-shkipera-2
+  title: У шкипера
+  material: холст, масло
+  size: 75×100 см
+  year: 2020
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ У шкипера ХМ 75х100 см 2020 г.   .JPG'
+
+- id: ulitka-babochka-i-prochie
+  title: Улитка, Бабочка и, прочие
+  material: холст, масло
+  size: 50×80 см
+  year: 2006
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Улитка, Бабочка и, прочие. ХМ 50х80 см , 2006 г.  .jpg'
+
+- id: khabar
+  title: Хабар
+  material: холст, масло
+  size: 50×70 см
+  year: 2004
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Хабар. хм 50х70 см. 2004 г..   .jpg'
+
+- id: tsvety-i-vaza
+  title: Цветы и ваза
+  material: холст, масло
+  size: 50×50 см
+  year: 2011
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Цветы и ваза. ХМ 50х50 см. 2011 г.  .JPG'
+
+- id: tsvety-na-doske
+  title: Цветы на доске
+  material: холст, масло
+  size: 40×60 см
+  year: 2003
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Цветы на доске. хМ 40х60 см, 2003 г.  .jpg'
+
+- id: chereshnya-i-kuvshin
+  title: Черешня и Кувшин
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ Черешня и Кувшин. ХМ 30х40 см, 2013 г.   .JPG'
+
+- id: upisatelya-fantasta
+  title: Уписателя- фантаста
+  material: холст, масло
+  size: 100×70 см
+  year: null
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ уписателя- фантаста. Хм 100х70 см 2)110 г.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: chashka-kofe
+  title: Чашка кофе
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/ чашка кофе. ХМ 40х30 см, 2009 г.  .JPG'
+
+- id: buterbrod-s-ikroy-2
+  title: Бутерброд с икрой
+  material: холст, масло
+  size: 30×45 см
+  year: 2014
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/Бутерброд с икрой. ХМ 30х45 см, 2014 г.   .JPG'
+
+- id: sliva-i-vishenki
+  title: Слива и вишенки
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/Слива и вишенки. ХМ 40х30 см, 2013 г.   .JPG'
+
+- id: khirurg-tsiryulnik
+  title: Хирург- Цирюльник
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/Хирург- Цирюльник. ХМ 40х50 см, 2009 г.  .JPG'
+
+- id: v-korzine-tsvety-04
+  title: В корзине, цветы
+  material: null
+  size: null
+  year: null
+  categories: [natyurmorty]
+  tags: []
+  source: ' Натюрморты/в корзине, цветы 04.jpg'
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: alye-parusa
+  title: Алые паруса
+  material: холст, масло
+  size: 15×15×15 см
+  year: 2025
+  categories: [korabli]
+  tags: [в наличии]
+  source: ' корабли/ Алые паруса. ХМ 15х15х15см, 2025 г.   .jpg'
+
+- id: vechnyy-gorod-sevastopol
+  title: Вечный город Севастополь
+  material: холст, масло
+  size: 80×60 см
+  year: 2023
+  categories: [fantastika]
+  tags: [в наличии]
+  source: ' в наличии/ Вечный город Севастополь. ХМ 80х60 см, 2023 г.   .JPG'
+  review: 'другая подпись к этой же картине: Вечный город севастопль. хМ 80х60 см.'
+
+- id: zolotye-vinogradniki-kryma
+  title: Золотые виноградники Крыма
+  material: холст, масло
+  size: 20×30 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ Золотые виноградники Крыма. ХМ 20х30см. 2025г.   .jpg
+
+- id: krym-predgore-topolya-rassvet
+  title: Крым предгорье, тополя, рассвет...
+  material: холст, масло
+  size: 40×40×40 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Крым предгорье, тополя, рассвет... ХМ 40х40х40см, 2025г.   .jpg'
+
+- id: krym-chernoe-more-luna
+  title: Крым, Чёрное море Луна
+  material: холст, масло
+  size: null
+  year: null
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Крым, Чёрное море Луна. Хм.jpg'
+  review: 'размер не указан или с опечаткой; год не указан или с опечаткой; категория выбрана по изображению; возможно, та же картина, что и: Крым, Чёрное море, луна'
+
+- id: krym-chernoe-more-luna-2
+  title: Крым, Чёрное море, луна...
+  material: холст, масло
+  size: 30×30×30 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Крым, Чёрное море, луна... Хм 30х30х30 см 2025 гю.jpg'
+  review: 'возможно, та же картина, что и: Крым, Чёрное море Луна'
+
+- id: krymskie-podsolnukhi-s-babochkami
+  title: Крымские Подсолнухи с Бабочками
+  material: холст, масло
+  size: 50×50 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Крымские Подсолнухи с Бабочками. ХМ 50х50 см, 2025 г.   .jpg'
+  review: категория выбрана по изображению
+
+- id: krymskie-gribochki
+  title: Крымские грибочки
+  material: холст, масло
+  size: 40×50 см
+  year: 2021
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ Крымские грибочки. ХМ40х50 см. 2021г.  .JPG
+
+- id: metallo-kristallicheskaya-struktura
+  title: Металло-кристаллическая структура
+  material: масло
+  size: 80×60 см
+  year: 2006
+  categories: [fantastika]
+  tags: [в наличии]
+  source: ' фантастика/ Металло-кристаллическая структура.М 80х60 см. 2006 г.   .jpg'
+
+- id: babochki-kryma
+  title: Бабочки Крыма
+  material: холст, масло
+  size: 45×15 см
+  year: 2023
+  categories: [koty]
+  tags: [в наличии]
+  source: КОТЫ/ Бабочки Крыма. ХМ 45х15см, 2023г.   .JPG
+  review: 'другая подпись к этой же картине: Ночные Бабочки. ХМ 50х12 см, 2021 г.'
+
+- id: pervyy-sevastopolskiy-tonnel-tsyganskiy-bronenosets-zhelezny
+  title: Первый севастопольский тоннель (цыганский), броненосец Железняков
+  material: холст, масло
+  size: 40×27 см
+  year: 2021
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Первый севастопольский тоннель (цыганский), броненосец Железняков, хм 40х27 см 2021 год.jpg'
+  review: 'категория выбрана по изображению; возможно, та же картина, что и: Севастополь, Первый гордской'
+
+- id: sevastopol-apollonovka
+  title: Севастополь, Аполлоновка
+  material: холст, масло
+  size: 50×70 см
+  year: 2024
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ Севастополь, Аполлоновка. ХМ 50х70 см. 2024 г.   .jpg
+
+- id: sevastopol-khersones-bazilika-mlechnyy-put
+  title: Севастополь, Херсонес, Базилика... Млечный Путь...
+  material: холст, масло
+  size: 40×30 см
+  year: 2025
+  categories: [fantastika, sevastopol]
+  tags: [в наличии]
+  source: ' фантастика/ Севастополь, Херсонес, Базилика... Млечный Путь... ХМ 40х30см, 2025г.   .jpg'
+
+- id: sevastopol-pamyatnik-zatoplennym-korablyam
+  title: Севастополь, памятник затопленным кораблям
+  material: null
+  size: null
+  year: null
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ Севастополь, памятник затопленным кораблям   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: sevastopolskaya-apollonovskaya-zelenukha-zolotaya-zelenukha
+  title: Севастопольская Аполлоновская зеленуха золотая зеленуха
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: [в наличии]
+  source: КОТЫ/ Севастопольская Аполлоновская зеленуха золотая зеленуха.jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: t-34-diorama-sapun-gora
+  title: Т-34, Диорама, Сапун-Гора
+  material: холст, масло
+  size: 30×40 см
+  year: 2023
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Т-34, Диорама, Сапун-Гора.  ХМ 30Х40 см, 2023 г.   . .JPG'
+  review: категория выбрана по изображению
+
+- id: khram-vozneseniya-nad-forosom
+  title: Храм Вознесения Над Форосом
+  material: холст, масло
+  size: 58×80 см
+  year: 2023
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Храм Вознесения Над Форосом.  ХМ 58х 80 см. 2023 г.   .JPG'
+  review: категория выбрана по изображению
+
+- id: chernomorskie-kotiki
+  title: Черноморские котики
+  material: холст, масло
+  size: 20×35 см
+  year: 2023
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Черноморские котики. ХМ 20х35 см, 2023 г.   .JPG'
+  review: категория выбрана по изображению
+
+- id: chernomorskie-shalandy-za-chas-do-rassveta
+  title: Черноморские шаланды, За час до рассвета...
+  material: холст, масло
+  size: 40×25 см
+  year: 2025
+  categories: [korabli]
+  tags: [в наличии]
+  source: ' в наличии/ Черноморские шаланды, За час до рассвета... ХМ 40х25см, 2025 г.   .jpg'
+  review: 'другая подпись к этой же картине: За час до Рассвета. ХМ 25х 45 см, 2025 г.'
+
+- id: chernoe-more-krym-na-stoyanke
+  title: Чёрное море, Крым. На стоянке
+  material: холст, масло
+  size: 40×60 см
+  year: 2022
+  categories: [korabli]
+  tags: [в наличии]
+  source: ' в наличии/ Чёрное море, Крым. На стоянке. ХМ 40х60 см, 2022 г. .JPG'
+  review: категория выбрана по изображению
+
+- id: chernoe-more-krym
+  title: Чёрное море, Крым
+  material: холст, масло
+  size: 30×30 см
+  year: 2024
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/ Чёрное море, Крым. ХМ 30х30 см. 2024г.   .jpg'
+  review: категория выбрана по изображению
+
+- id: chernoe-more-sevastopol-mayak-na-myse-khersones
+  title: Чёрное море, Севастополь, маяк на мысе Херсонес
+  material: холст, масло
+  size: 60×80 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ Чёрное море, Севастополь, маяк на мысе Херсонес. ХМ 60х80см 2025г.   .jpg
+
+- id: chernoe-more-svezhiy-veter
+  title: Чёрное море, свежий ветер
+  material: оргалит, масло
+  size: 25×30 см
+  year: 2003
+  categories: [korabli]
+  tags: [в наличии]
+  source: ' корабли/ Чёрное море, свежий ветер. Х-М-орг, 25х30см 2003г.   .jpg'
+  review: материал записан как «Х-М-орг», проверить
+
+- id: pobeditel-stikhiy
+  title: Победитель Стихий
+  material: холст, масло
+  size: 40×50 см
+  year: 2024
+  categories: [korabli]
+  tags: [в наличии]
+  source: ' корабли/ Победитель Стихий. ХМ 40х50 см, 2024 г.   .jpg'
+
+- id: guttiere-i-ikhtiandr-adam-i-eva-v-okeane
+  title: Гуттиэре и Ихтиандр - Адам и Ева в океане...
+  material: холст, масло
+  size: 50×40 см
+  year: 2024
+  categories: [fantastika]
+  tags: [в наличии]
+  source: ' фантастика/Гуттиэре и Ихтиандр - Адам и Ева в океане... ХМ 50х40см 2024 г..jpg'
+  review: 'другая подпись к этой же картине: Гуттиэре и Ихтиандр. 50х 40 см, 2024 г.'
+
+- id: krym-vorontsovsky-park
+  title: Крым, Воронцовскй парк
+  material: null
+  size: null
+  year: null
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: ' в наличии/Крым, Воронцовскй парк. .jpg'
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: iskhod
+  title: Исход
+  material: холст, масло
+  size: 60×80 см
+  year: 2022
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/  Исход. хМ 60х80 см, 2022 г.   .JPG'
+  review: 'возможно, та же картина, что и: ИСХОД. ХМ 40х60'
+
+- id: pod-mlechnym-putem
+  title: Под Млечным путём
+  material: холст, масло
+  size: 60×80 см
+  year: 2008
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/  Под Млечным путём. ХМ 60х80 см. 2008 г.   .jpg'
+  review: 'другая подпись к этой же картине: К Звёзда Млечного Пупи. ХМ 60х80 см. 2006 г.'
+
+- id: avantyuristy
+  title: Авантюристы
+  material: холст, масло
+  size: 30×40 см
+  year: 2019
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Авантюристы. ХМ 30х40 см 2019 г.   .JPG'
+
+- id: alye-parusa-v-oblakakh
+  title: Алые паруса в облаках
+  material: холст, масло
+  size: 80×60 см
+  year: 2018
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Алые паруса в облаках. ХМ 80ъ60 см, 2018 г.   .jpg'
+  review: 'другая подпись к этой же картине: Алые паруса в облаках. ХМ 80х60 см, 2014 г.'
+
+- id: alye-parusa-2
+  title: Алые паруса
+  material: холст, масло
+  size: 50×70 см
+  year: 2016
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Алые паруса. ХМ 50х70 см. 2016 г.  .jpg'
+  review: 'другая подпись к этой же картине: Алые-алые паруса в небесах. ХМ 80х60 см. 2018 г.'
+
+- id: angel-khranitel
+  title: Ангел- Хранитель
+  material: холст, масло
+  size: 50×70 см
+  year: 2003
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Ангел- Хранитель. ХМ 50х70 см, 2003 г.   .jpg'
+
+- id: baken
+  title: Бакен
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Бакен . ХМ 40х30 см. 2007г.  .jpg'
+
+- id: blesk
+  title: Блеск
+  material: холст, масло
+  size: 40×25 см
+  year: 2017
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Блеск. ХМ 40х25 см, 2017 г.   .jpg'
+
+- id: bronenosets-beregovoy-oborony
+  title: Броненосец береговой обороны
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Броненосец береговой обороны. ХМ 30х40 см. 2008 г.  .bmp'
+
+- id: bronenosnyy-flot-rossii
+  title: Броненосный флот России
+  material: холст, масло
+  size: 70×50 см
+  year: 2005
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Броненосный флот России. ХМ70х50 см, 2005 г.   .jpg'
+
+- id: v-brone
+  title: В Броне
+  material: холст, масло
+  size: null
+  year: 2018
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ В Броне. ХМ №0х40 см, 2018 г.   .JPG'
+  review: размер не указан или с опечаткой
+
+- id: v-dalniy-pokhod
+  title: В Дальний поход
+  material: холст, масло
+  size: 60×80 см
+  year: 2007
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ В Дальний поход. хм60х80 см, 2007 г.   .jpg'
+  review: 'другая подпись к этой же картине: В дальний поход на всех парусах. ХМ 60х80, 2007г.'
+
+- id: v-patrulnom-pokhode
+  title: В патрульном походе
+  material: холст, масло
+  size: 70×100 см
+  year: 2002
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ В патрульном походе. ХМ 70х100 см. 2002Г.   .jpg'
+
+- id: v-patrulnyy-pokhod
+  title: В патрульный поход
+  material: холст, масло
+  size: 50×70 см
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ В патрульный поход. ХМ 50х70 см, 2098 г.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: vpokhod-na-vsekh-parusakh
+  title: ВПоход на всех парусах
+  material: холст, масло
+  size: 60×80 см
+  year: 2006
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ ВПоход на всех парусах. ХМ 60х80 см. 2006 г.  .jpg'
+  review: 'другая подпись к этой же картине: Полный вперёд под лиселями. Х М 60х80см, 2009г.'
+
+- id: vozvraschenie-v-sevastopol
+  title: Возвращение в Севастополь
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Возвращение в Севастополь. ХМ 50х70 см, 1998 г.  .jpg'
+
+- id: vozvraschenie-domoy
+  title: Возвращение домой
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Возвращение домой. ХМ 50х70 см 1998г.   .jpg'
+  review: 'другая подпись к этой же картине: Возвращение. ХМ 70х60см, 2004г.'
+
+- id: vostok-1-nad-krymom
+  title: Восток-1 над Крымом
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Восток-1 над Крымом. ХМ 30х40 см, 2013 г.   .jpg'
+  review: 'другая подпись к этой же картине: Восток - 1 над Крымом. Х30х40 см, 2010 г.'
+
+- id: vuazen-v-polete
+  title: Вуазен в полёте
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Вуазен в полёте. Хм 30х40 см. 2008 г.  .bmp'
+
+- id: vuazen-na-grafskoy-pristani
+  title: Вуазен на Графской пристани
+  material: холст, масло
+  size: 30×40 см
+  year: 2014
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Вуазен на Графской пристани. Хм 30х40 см 2014 г.   .JPG'
+  review: 'другая подпись к этой же картине: Делане-Бельвиль у Гравской пристани. ХМ 30х40см, 2009г.'
+
+- id: galo
+  title: Гало
+  material: холст, масло
+  size: 60×80 см
+  year: 2006
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Гало. ХМ 60х80 см, 2006г.   .bmp'
+  review: 'другая подпись к этой же картине: Гало над Чёрным морем. ХМ 60х80см, 2009г.'
+
+- id: groza-baken
+  title: Гроза, Бакен
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Гроза, Бакен. хМ 40х30 см.  2011 г.   .jpg'
+
+- id: dipmissiya
+  title: Дипмиссия
+  material: холст, масло
+  size: 40×80 см
+  year: 2009
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ ДИПМИССИЯ. хм 40Х80 СМ . 2009 Г.   .jpg'
+
+- id: diptikh-vpered
+  title: Диптих Вперёд
+  material: холст, масло
+  size: null
+  year: 1997
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Диптих Вперёд. ХМ 1997 г.   .bmp'
+  review: размер не указан или с опечаткой
+
+- id: diptikh
+  title: Диптих
+  material: холст, масло
+  size: 70×50 см
+  year: 1997
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Диптих. ХМ 70х50 и, 70х50 см, 1997 г.  .bmp'
+
+- id: zhd-na-apolonovke
+  title: ЖД На Аполоновке
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ ЖД На Аполоновке. ХМ 30х40 см, 2006 г.   .jpg'
+
+- id: zvezdnyy-put
+  title: Звёздный Путь
+  material: холст, масло
+  size: null
+  year: 2010
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Звёздный Путь. ХМ 40х330 см 2010 г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: zurbagan
+  title: Зурбаган
+  material: холст, масло
+  size: 50×70 см
+  year: 2007
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Зурбаган. ХМ 50х70 см, 2007 г.  .jpg'
+
+- id: imperatorskiy-lokomotiv-na-makarovke
+  title: Императорский локомотив на Макаровке
+  material: холст, масло
+  size: 40×50 см
+  year: 2012
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Императорский локомотив на Макаровке. ХМ 40х 5о см. 2012 г.   .jpg'
+  review: 'другая подпись к этой же картине: Императорский локомотив на макаровке'
+
+- id: imperskiy-patrul
+  title: Имперский Патруль
+  material: холст, масло
+  size: 70×100 см
+  year: 2003
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Имперский Патруль. ХМ 70х100 см, 2003 г.  .jpg'
+
+- id: ispana-syuiza-v-krymu
+  title: Испана-Сюиза в Крыму
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Испана-Сюиза в Крыму. ХМ 30х40 см, 2008 г.   .jpg'
+
+- id: kvvd
+  title: КВВД
+  material: холст, масло
+  size: 50×60 см
+  year: 2015
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ КВВД . хм 50х60 см 2015 г.  .jpg'
+  review: 'другая подпись к этой же картине: Танк КВВД В Крыму. ХМ 50х60 см, 2017 г.'
+
+- id: klassicheskiy-ernomorskiy-fregat
+  title: Классический ерноморский фрегат
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Классический ерноморский фрегат. ХМ 40х50 см, 2009 г.   .JPG'
+
+- id: kranoe-nebo-iskhod
+  title: Краное небо исход
+  material: холст, масло
+  size: 40×80 см
+  year: 2005
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Краное небо исход. ХМ 40х80 см .2005г..jpg'
+
+- id: kukuruzniki-v-lyubimovke
+  title: Кукурузники в Любимовке
+  material: холст, масло
+  size: 30×25 см
+  year: null
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Кукурузники в Любимовке. ХМ 30х25 см. 217 г.   .JPG'
+  review: год не указан или с опечаткой
+
+- id: lyubimovka-farman
+  title: Любимовка. Фарман
+  material: холст, масло
+  size: 30×40 см
+  year: 2010
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Любимовка. Фарман. ХМ 30х40 см, 2010 г.   .jpg'
+
+- id: mezhreysovaya-stoyanka
+  title: Межрейсовая стоянка
+  material: холст, масло
+  size: 40×30 см
+  year: 2017
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Межрейсовая стоянка. хМ 40х30 см, 2017 г.   .jpg'
+
+- id: mikhaylovskaya-batareya
+  title: Михайловская батарея
+  material: холст, масло
+  size: 40×60 см
+  year: 2015
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Михайловская батарея. ХМ 40х60см, 2015 г.   .jpg'
+
+- id: morskoy-prostor
+  title: Морской простор
+  material: холст, масло
+  size: 30×50 см
+  year: 2018
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Морской простор. ХМ 30х50 см, 2018 г   .JPG'
+
+- id: mys-fiolent
+  title: Мыс Фиолент
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Мыс Фиолент.  ХМ 50х70 см, 1998 г.   .jpg'
+
+- id: na-stoyanochnom-yakore
+  title: На стояночном якоре
+  material: холст, масло
+  size: 25×30 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ На стояночном якоре. ХМ 25х30 см 2014 г.  .jpg'
+
+- id: nochnaya-stoyanka
+  title: Ночная стоянка
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Ночная стоянка. ХМ 30х40 см,  2017 г.  .JPG'
+
+- id: obraz-pobeditelya
+  title: Образ Победителя
+  material: холст, масло
+  size: 60×80 см
+  year: 2005
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Образ Победителя. ХМ 60х80 см, 2005 г.   .jpg'
+
+- id: odinochka
+  title: Одиночка
+  material: холст, масло
+  size: 100×100 см
+  year: 1998
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Одиночка. ХМ 100х100 см, 1998 г.   .jpg'
+
+- id: otkryte-raya
+  title: Открыте Рая
+  material: холст, масло
+  size: 60×80 см
+  year: 2018
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Открыте Рая. ХМ 60х80 см. 2018 г.   .jpg'
+  review: 'другая подпись к этой же картине: Открытие рая. хм 70х100 см, 2017 г.'
+
+- id: otkrytoe-more
+  title: Открытое море
+  material: холст, масло
+  size: 60×30 см
+  year: 2018
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Открытое море. ХМ 60х30 см, 2018 г.   .JPG'
+
+- id: par-i-kolesa
+  title: Пар и колёса
+  material: холст, масло
+  size: 30×40 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Пар и колёса. Хм 30х40 см, 2014 г.   .JPG'
+
+- id: parovozy-sevastopolya
+  title: Паровозы Севастополя
+  material: холст, масло
+  size: 40×50 см
+  year: 2005
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Паровозы Севастополя. ХМ 40х50 см, 2005 г.  .jpg'
+  review: 'другая подпись к этой же картине: Локомотив XIX века В Севастополе. ХМ 30х40см 2008г.'
+
+- id: parokhody-v-troitskoy
+  title: Пароходы в троицкой
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Пароходы в троицкой. ХМ 30х40 см. 2008 г.   .jpg'
+  review: 'другая подпись к этой же картине: Троицкая набережная. ХМ 30х40см, 2007г.'
+
+- id: parus-sredi-voln
+  title: Парус, среди волн
+  material: холст, масло
+  size: 50×40 см
+  year: 2010
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Парус, среди волн. ХМ 50х 40 см, 2010 г,  .JPG'
+
+- id: parusa
+  title: Паруса
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Паруса ХМ 30х40 см. 2021 г.  .JPG'
+
+- id: parusa-kolokol
+  title: Паруса. Колокол
+  material: холст, масло
+  size: 20×30 см
+  year: 2021
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Паруса. Колокол. ХМ 20х30 см, 2021 г.  .JPG'
+
+- id: pirat
+  title: Пират
+  material: холст, масло
+  size: 50×70 см
+  year: 1996
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Пират. ХМ 50х70 см, 1996г.   .jpg'
+
+- id: pobeditel-bur
+  title: Победитель Бурь
+  material: холст, масло
+  size: 40×50 см
+  year: 2013
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Победитель Бурь ХМ 40х50 см, 2013г.   .JPG'
+
+- id: pod-krasnym-nebom
+  title: Под Красным небом
+  material: холст, масло
+  size: 70×100 см
+  year: 1994
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Под Красным небом. ХМ 70х100 см, 1994 г.    .jpg'
+
+- id: pod-zvezdami-sredi-voln
+  title: Под звёздами, среди волн
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Под звёздами, среди волн. хм 40х30 см, 2014 г.   .jpg'
+  review: 'возможно, та же картина, что и: Одиночное плавание'
+
+- id: pod-krasnoy-lunoy
+  title: Под красной луной
+  material: холст, масло
+  size: 60×80 см
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Под красной луной. Хм 60х80 см.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: polnyy-vpered
+  title: Полный Вперёд
+  material: холст, масло
+  size: 50×70 см
+  year: 2004
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Полный Вперёд. ХМ 50х70 см, 2004г. .jpg'
+
+- id: polnyy-vpered-2
+  title: Полный вперёд!
+  material: холст, масло
+  size: 40×30 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Полный вперёд! ХМ40х30 см  2021 г.   .jpg'
+
+- id: polutorka-na-sapun-gore
+  title: Полуторка на Сапун- Горе
+  material: холст, масло
+  size: 40×30 см
+  year: 2016
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Полуторка на Сапун- Горе. ХМ 40х30 см, 2016 г.   .jpg'
+  review: 'возможно, та же картина, что и: Сапун- Гора, первый виноматериал'
+
+- id: posle-boya-s-pobedoy
+  title: После боя, с Победой
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ После боя , с Победой. ХМ 50х70 см, 1998 г.   .jpg'
+
+- id: prizrachnyy-gorod
+  title: Призрачный город
+  material: холст, масло
+  size: 50×40 см
+  year: 2006
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ Призрачный город. ХМ 50х40 см, 2006 г..jpg'
+  review: 'другая подпись к этой же картине: Призрачный Город. хМ 45х60 см. 2006 г.'
+
+- id: pushki-kane-na-aleksandrovskoy-bataree
+  title: Пушки Канэ на Александровской батарее
+  material: холст, масло
+  size: 40×80 см
+  year: 2020
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Пушки Канэ на Александровской батарее. ХМ 40х80 см, 2020 г.   .JPG'
+  review: 'другая подпись к этой же картине: Севастополь, мыс Александровский, 48- батарея .пушки Кане. ХМ 60х30см, 2021г.'
+
+- id: russo-balt-na-ploschadi-kornilova
+  title: Руссо-Балт на площади Корнилова
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Руссо-Балт на площади Корнилова. ХМ 40х 30 см. 2014г. .jpg'
+  review: 'другая подпись к этой же картине: Руссо-Балт на площади Корнилова. ХМ 35х45 см, 2016 г.'
+
+- id: rybatskaya-shalanda
+  title: Рыбацкая шаланда
+  material: холст, масло
+  size: 30×20 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Рыбацкая шаланда. ХМ 30х20 см, 2021 г.   .jpg'
+
+- id: su-27-v-sevastopole
+  title: СУ-27 в Севастополе
+  material: холст, масло
+  size: 40×50 см
+  year: 2017
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ СУ-27 в Севастополе. ХМ 40х50 см, 2017 г.   .jpg'
+  review: 'другая подпись к этой же картине: СУ-27 над Севастополем. ХМ 40х60 см, 2018 г.'
+
+- id: samyy-polnyy-vpered
+  title: Самый Полный Вперёд...
+  material: холст, масло
+  size: 80×60 см
+  year: 2025
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Самый Полный Вперёд... ХМ 80х60 см, 2025 г.   .jpg'
+
+- id: samyy-polnyy-vpered-2
+  title: Самый полный вперёд
+  material: холст, масло
+  size: 40×30 см
+  year: 2022
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Самый полный вперёд. ХМ 40х30 см, 2022 г.  .JPG'
+
+- id: samyy-polnyy-vpered-3
+  title: Самый полный вперёд
+  material: холст, масло
+  size: 40×30 см
+  year: 2016
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Самый полный вперёд. хМ 40х30 см. 2016 г.   .jpg'
+
+- id: svezhiy-veter
+  title: Свежий ветер
+  material: холст, масло
+  size: 40×30 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Свежий ветер. хМ 40х30 см, 2021 г.   .jpg'
+
+- id: sevastopol-rossiya-slava
+  title: Севастополь, Россия. Слава!
+  material: холст, масло
+  size: 70×100 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Севастополь,Россия. Слава!. ХМ 70х100 см. 2014 г.   .jpg'
+
+- id: sevastopolskaya-marina
+  title: Севастопольская марина
+  material: холст, масло
+  size: 30×40 см
+  year: 2020
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Севастопольская марина.Хм 30х40 см, 2020 г.   .JPG'
+
+- id: sevastopolskie-tonneli
+  title: Севастопольские тоннели
+  material: холст, масло
+  size: 40×50 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Севастопольские тоннели. Хм 40х50 см 2014 г.  .JPG'
+
+- id: sevastopolskiy-vokzal
+  title: Севастопольский вокзал
+  material: холст, масло
+  size: 40×50 см
+  year: 2006
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Севастопольский вокзал. ХМ ХМ 40х 50 см. 2006 г.   .jpg'
+  review: 'другая подпись к этой же картине: Севастопольский вокзал. ХМ 40х55см, 2011г.'
+
+- id: sevastopolskiy-zakat
+  title: Севастопольский закат
+  material: холст, масло
+  size: 60×80 см
+  year: 2014
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Севастопольский закат. ХМ 60х80 см. 2014 г.   .jpg'
+  review: 'другая подпись к этой же картине: Константиновская Батарея, рейд Севастополя. ХМ 60х80 см, 2014 г.'
+
+- id: sitroen-na-yubk
+  title: Ситроен на ЮБк
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Ситроен на ЮБк. Хм 30х40 см, 2009г.   .jpg'
+
+- id: smena-kursa
+  title: Смена курса
+  material: холст, масло
+  size: 50×30 см
+  year: 2015
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Смена курса. ХМ 50х30 см. 2015 г.   .jpg'
+
+- id: smena-kursa-2
+  title: Смена курса
+  material: холст, масло
+  size: 70×100 см
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Смена курса. хМ 70х100 см, 1905 г.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: sredi-voln
+  title: Среди волн
+  material: холст, масло
+  size: 50×70 см
+  year: 2009
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Среди волн. хм 50х70 см 2009 г.   .JPG'
+
+- id: sredniy-chernomorskiy-seyner
+  title: Средний Черноморский Сейнер
+  material: холст, масло
+  size: 30×40 см
+  year: 2022
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Средний Черноморский Сейнер. ХМ 30х40 см. 2022 г.   .jpg'
+  review: 'возможно, та же картина, что и: Средний Черноморский сейнер. хМ'
+
+- id: sredniy-chernomorskiy-seyner-2
+  title: Средний Черноморский сейнер
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Средний Черноморский сейнер. хМ 30х40 см. 2021 г.   .jpg'
+  review: 'возможно, та же картина, что и: Средний Черноморский Сейнер. ХМ'
+
+- id: u-beregov-alushty-medved-gora
+  title: У берегов Алушты, Медведь-Гора
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ У берегов Алушты, Медведь-Гора. ХМ 40х50 см. 2009г.   .JPG'
+
+- id: u-krepostnykh-sten
+  title: У крепостных стен
+  material: холст, масло
+  size: 40×50 см
+  year: 1998
+  categories: [korabli, fantastika]
+  tags: []
+  source: ' корабли/ У крепостных стен. ХМ 40х50 см, 1998 г.   .jpg'
+
+- id: u-krymskikh-beregov
+  title: У крымских берегов
+  material: холст, масло
+  size: 70×100 см
+  year: 1997
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ У крымских берегов. ХМ 70х100 см, 1997 г.  .jpg'
+
+- id: ukrotitel-morey
+  title: Укротитель морей
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Укротитель морей. ХМ 40х30 см. 2006 г.  .jpg'
+
+- id: upravlyaya-vetrom
+  title: Управляя ветром
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Управляя ветром. хМ 30х40 см. 2021 г.   .JPG'
+
+- id: utro-na-fiolente
+  title: Утро на Фиоленте
+  material: холст, масло
+  size: 30×40 см
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Утро на Фиоленте. ХМ 30х40 см.   .JPG'
+  review: год не указан или с опечаткой
+
+- id: farman-nad-sevastopolem
+  title: Фарман над Севастополем
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Фарман над Севастополем. ХМ 30х40 см. 2009 г.   .jpg'
+  review: 'другая подпись к этой же картине: Фарман , Константиновская Батарея. ХМ 30х40 см, 2009 г.; другая подпись к этой же картине: Фарман над Севастополем. Хм 30х40см 2008г.'
+
+- id: flagi
+  title: Флаги
+  material: холст, масло
+  size: 40×50 см
+  year: 2005
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Флаги. ХМ 40х50 см, 2005 г.   .jpg'
+
+- id: chernomorskaya-armada
+  title: Черноморская Армада
+  material: холст, масло
+  size: 70×100 см
+  year: 2012
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Черноморская Армада. ХМ 70х100 см, 2012 г.   .JPG'
+
+- id: chernomorskiy-fregat-khviii-vek
+  title: Черноморский фрегат ХVIII век
+  material: холст, масло
+  size: 30×40 см
+  year: 2023
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Черноморский фрегат ХVIII век ХМ 30х 40 см, 2023 г.   .jpg'
+
+- id: cheromortsy
+  title: Чероморцы
+  material: холст, масло
+  size: 40×30 см
+  year: 2024
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Чероморцы. ХМ 40х30 см.2024 г.   .jpg'
+
+- id: shalanda-rassvet
+  title: Шаланда, рассвет
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Шаланда, рассвет. хМ 30х40 см. 2017г.   .jpg'
+
+- id: shtormit-svet-bakena
+  title: Штормит, свет Бакена
+  material: холст, масло
+  size: 40×30 см
+  year: 2004
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Штормит, свет Бакена. ХМ 40х30 см, 2004 г.   .bmp'
+
+- id: eskadra-sveta
+  title: Эскадра Света
+  material: холст, масло
+  size: 80×100 см
+  year: 2006
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ Эскадра Света. ХМ 80х100 см, 2006 г.  .jpg'
+
+- id: yunye-bakenschiki
+  title: Юные бакенщики
+  material: холст, масло
+  size: 60×80 см
+  year: 2013
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ Юные бакенщики. ХМ 60х80 см, 2013 г.   .JPG'
+
+- id: gory-parusa
+  title: Горы, паруса
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ горы, паруса. ХМ 30х40 см, 2017 г.   .JPG'
+
+- id: korma
+  title: Корма
+  material: холст, масло
+  size: 30×40 см
+  year: 2016
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ корма хм 30х40 см. 2016 г.   .JPG'
+
+- id: lunnaya-dorozhka
+  title: Лунная дорожка
+  material: холст, масло
+  size: 40×25 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ лунная дорожка. ХМ40х25 см. 2014г.jpg'
+
+- id: mezhdu-voln
+  title: Между волн
+  material: холст, масло
+  size: 40×30 см
+  year: 2018
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ между волн ХМ 40х30 см .., 2018г.   .JPG'
+
+- id: na-abordazh
+  title: На абордаж
+  material: холст, масло
+  size: 60×80 см
+  year: 1996
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ на абордаж. Хм 60х80 см 1996г.   .jpg'
+
+- id: na-vsekh-parusakh
+  title: На всех парусах
+  material: холст, масло
+  size: 25×30 см
+  year: 2014
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ на всех парусах. ХМ 25х30 см, 2014 г.  .JPG'
+
+- id: parusa-volny
+  title: Паруса, волны
+  material: холст, масло
+  size: 30×20 см
+  year: 2023
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ пАРУСА, ВОЛНЫ. хм 30Х20 СМ 2023 Г.   .JPG'
+
+- id: parovoz-cherepanova-na-makarovke
+  title: Паровоз Черепанова на Макаровке
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [korabli, sevastopol]
+  tags: []
+  source: ' корабли/ паровоз Черепанова на Макаровке. ХМ 30х40 см. 2011 г.   .JPG'
+
+- id: samolet-kalinina
+  title: Самолёт Калинина
+  material: холст, масло
+  size: 40×50 см
+  year: 2015
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ самолёт Калинина. Хм 40х50 см. 2015 г.   .jpg'
+  review: 'возможно, та же картина, что и: Самолёт Калинина над'
+
+- id: samolet-sikorskogo-nad-konstantinovskoy-batareey
+  title: Самолёт Сикорского над Константиновской батареей
+  material: холст, масло
+  size: 40×50 см
+  year: 2020
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ самолёт Сикорского над Константиновской батареей. ХМ 40х50 см, 2020 г.   .JPG'
+
+- id: svet-mayaka
+  title: Свет маяка
+  material: холст, масло
+  size: 55×55 см
+  year: 2004
+  categories: [korabli]
+  tags: []
+  source: ' корабли/ свет маяка. ХМ 55х55 см, 2004 г.   .jpg'
+
+- id: bez-nazvaniya
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/20250404_111416.jpg'
+  review: нет названия
+
+- id: veter-parusa
+  title: Ветер, паруса
+  material: холст, масло
+  size: 20×30 см
+  year: 2023
+  categories: [korabli]
+  tags: []
+  source: ' корабли/Ветер, паруса. ХМ 20х30 см. 2023 г.   .JPG'
+
+- id: bez-nazvaniya-2
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [korabli]
+  tags: []
+  source: ' корабли/рр (26).jpg'
+  review: нет названия
+
+- id: sozvezdie-ayu-dag-2016
+  title: Созвездие Аю- Даг 2016
+  material: холст, масло
+  size: 30×30 см
+  year: 2016
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/  Созвездие Аю- Даг 2016. ХМ 30х30 см, 2016 г.   .jpg'
+
+- id: balaklavskiy-portal
+  title: Балаклавский портал
+  material: холст, масло
+  size: 50×60 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/  балаклавский портал. ХМ 50х60 см, 2007 г.   .JPG'
+
+- id: a-vse-taki-ona-ploskaya
+  title: А, всё таки она Плоская!!!...
+  material: холст, масло
+  size: 80×80 см
+  year: 2022
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ А, всё таки она Плоская !!!...  х м 80х80 см 2022 г.   .JPG'
+
+- id: an-2-zvezdnyy-kolokol
+  title: АН-2, Звёздный Колокол
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ АН-2, Звёздный Колокол. хМ 40х30 см, 2012 г.   .JPG'
+
+- id: abservatoriya
+  title: Абсерватория
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Абсерватория. ХМ 40х30 см, 2011г.   .jpg'
+
+- id: aleksey-mamontov
+  title: Алексей Мамонтов
+  material: холст, масло
+  size: 50×40 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Алексей Мамонтов. ХМ 50х40 см 2007 г.   .jpg'
+
+- id: amzonka
+  title: Амзонка
+  material: холст, масло
+  size: 50×70 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Амзонка. ХМ 50х70 см, 2004 г.   .jpg'
+
+- id: angel-khranitel-2
+  title: Ангел- Хранитель
+  material: холст, масло
+  size: 80×60 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Ангел- Хранитель  ХМ 80х60 см, 2006 г.   .JPG'
+
+- id: artefakt
+  title: Артефакт
+  material: холст, масло
+  size: 60×100 см
+  year: 1998
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Артефакт. ХМ 60х100 см, 1998 г.   .bmp'
+
+- id: asteroidy-k-dalney-galaktike
+  title: Астероиды. К дальней галактике
+  material: холст, масло
+  size: 40×50 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астероиды. К дальней галактике. ХМ 40х50 см 2006 г.   .jpg'
+
+- id: asteroidy-predtechi
+  title: Астероиды. предтечи
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астероиды. предтечи. ХМ 30х40,см, 2006 г.   .jpg'
+
+- id: astro-odisseya
+  title: Астро одиссея
+  material: холст, масло
+  size: 40×70 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астро одиссея ХМ40х70 см. 2006 г.   .bmp'
+
+- id: astrobayk-transformer
+  title: Астробайк трансформер
+  material: холст, масло
+  size: 40×80 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астробайк трансформер. ХМ 40х80 см, 2006г.   .jpg'
+
+- id: astrobayk
+  title: Астробайк
+  material: холст, масло
+  size: 70×90 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астробайк. ХМ 70х90 см. 2002 г.   .jpg'
+
+- id: astrobayker
+  title: Астробайкер
+  material: холст, масло
+  size: 40×50 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астробайкер. ХМ 40х50 см, 2011 г.   .JPG'
+
+- id: astropatrul
+  title: Астропатруль
+  material: холст, масло
+  size: 40×80 см
+  year: 2008
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астропатруль. Хм 40х80 см, 2008 г.   .jpg'
+
+- id: astrokhronos
+  title: Астрохронос
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Астрохронос. хМ 40х30 см, 2011 г.   .JPG'
+
+- id: aeronavtika
+  title: Аэронавтика
+  material: холст, масло
+  size: 80×60 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Аэронавтика. ХМ 80х60 см, 2007 г.   .jpg'
+
+- id: b0lotnyy-kochevnik
+  title: Б0лотный Кочевник
+  material: холст, масло
+  size: 80×60 см
+  year: 2000
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Б0лотный Кочевник. ХМ 80х60 см, 2000 г.   .jpg'
+
+- id: bazovaya-podlodka
+  title: Базовая подлодка
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Базовая подлодка. ХМ 30х40 см 2008 г   .jpg'
+
+- id: balaklavskie-energii
+  title: Балаклавские Энергии
+  material: холст, масло
+  size: 80×100 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Балаклавские Энергии. хм 80х100 см, 3023 г.   .JPG'
+  review: год не указан или с опечаткой
+
+- id: bereg-mechty
+  title: Берег Мечты
+  material: холст, масло
+  size: 70×100 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Берег Мечты. ХМ 70х100 см, 2005 г.   .jpg'
+
+- id: brevenchatyy-zhd-most
+  title: Бревенчатый ЖД мост
+  material: холст, масло
+  size: 50×40 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Бревенчатый ЖД мост. хМ 50х40 см. 2011 г.   .JPG'
+
+- id: v-asteroide
+  title: В Астероиде
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ В Астероиде. хМ 40х30 см, 2007 г.   .jpg'
+
+- id: v-glubinakh-titana
+  title: В глубинах Титана
+  material: холст, масло
+  size: 60×80 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ В глубинах Титана. ХМ 60х80 см, 2011г.   .jpg'
+
+- id: v-nedrakh-neptuna
+  title: В недрах Нептуна
+  material: холст, масло
+  size: 60×80 см
+  year: 2012
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ В недрах Нептуна. хМ 60х80 см, 2012 г.   .tif'
+
+- id: v-poiske
+  title: В поиске
+  material: холст, масло
+  size: 40×30 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ В поиске. ХМ 40х30 см, 2005 г.   .bmp'
+
+- id: val
+  title: ВаЛ...
+  material: холст, масло
+  size: 60×80 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ВаЛ... ХМ 60х80 см. 2006 г.  .bmp'
+
+- id: vodovorot
+  title: Водоворот
+  material: холст, масло
+  size: 50×70 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Водоворот. ХМ 50х70 см, 2007 г.  .jpg'
+
+- id: geolog
+  title: Геолог
+  material: холст, масло
+  size: 50×35 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Геолог. ХМ 50х35 см, 2006 г.   .jpg'
+
+- id: glubokovodnyy-bayk
+  title: Глубоководный Байк
+  material: холст, масло
+  size: 50×70 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Глубоководный Байк. ХМ50х70 см, 2011г.   .JPG'
+
+- id: gorod-v-oblakakh
+  title: Город в облаках
+  material: холст, масло
+  size: 50×40 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Город в облаках. ХМ 50х40 см. 2007 г.   .jpg'
+  review: 'другая подпись к этой же картине: Над облаками. Хм60х50 см. 2005 г.'
+
+- id: dnk
+  title: ДНК
+  material: холст, масло
+  size: 90×70 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ДНК. ХМ 90х 70 см. 2002 г.   .jpg'
+
+- id: desh
+  title: ДЭШ
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ДЭШ. ХМ 40х30 см, 2008 г.   .jpg'
+
+- id: desant-na-saturn
+  title: Десант на Сатурн
+  material: холст, масло
+  size: 50×80 см
+  year: 2010
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Десант на Сатурн. ХМ 50х80 см, 2010 г.   .JPG'
+
+- id: drakoni-zhemchuga
+  title: Драконьи жемчуга
+  material: холст, масло
+  size: null
+  year: 2001
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Драконьи жемчуга. хМ 7-х50 см. 2001 г.   .bmp'
+  review: размер не указан или с опечаткой
+
+- id: zhemchuzhina
+  title: Жемчужина
+  material: холст, масло
+  size: 70×50 см
+  year: 2002
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Жемчужина. ХМ 70х50 см. 2002 г.  .jpg'
+  review: 'другая подпись к этой же картине: Волшебное царство в жемчужине. ХМ 80х60 см 2007г.'
+
+- id: zhizn-s-veroyu
+  title: Жизнь с Верою
+  material: холст, масло
+  size: 70×50 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Жизнь с Верою. Хм 70х50 см, 2005 г.   .jpg'
+
+- id: zvezdovorot
+  title: Звездоворот
+  material: холст, масло
+  size: 60×80 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Звездоворот. ХМ 60х80 см, 2004 г.   .jpg'
+
+- id: zvezdnye-marshruty
+  title: Звёздные Маршруты
+  material: холст, масло
+  size: 40×40 см
+  year: 2022
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Звёздные Маршруты. хм 40Х40 СМ .2022 г.   ..jpg'
+
+- id: zvezdnyy-delfin-nad-krymom
+  title: Звёздный Дельфин. над крымом
+  material: холст, масло
+  size: 80×60 см
+  year: 2024
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Звёздный Дельфин. над крымом. Хм 80х60 см, 2024 г.   .JPG'
+
+- id: zvezdnyy-most
+  title: Звёздный мост
+  material: холст, масло
+  size: 70×100 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Звёздный мост. ХМ 70х100 см 2006г.   .jpg'
+  review: 'другая подпись к этой же картине: Звёздный мост. ХМ 7-0 х100 см, 2006 г.'
+
+- id: zolotoy-klyuchik-2
+  title: Золотой ключик
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Золотой ключик. ХМ 40х30 см, 2006 г.   .jpg'
+
+- id: iskhod-2
+  title: Исход
+  material: холст, масло
+  size: 40×60 см
+  year: 2023
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ИСХОД. ХМ 40х60 см. 2023 г.   .JPG'
+  review: 'возможно, та же картина, что и: Исход. хМ 60х80 см, 2022'
+
+- id: izumrudnyy-gorod
+  title: Изумрудный Город
+  material: холст, масло
+  size: 70×100 см
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Изумрудный Город. ХМ 70х100 см. 1997 г.   .jpg'
+
+- id: iskhod-v-mirazhe
+  title: Исход в Мираже
+  material: холст, масло
+  size: 60×80 см
+  year: 2014
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Исход в Мираже. ХМ 60х80 см, 2014 г.  .JPG'
+
+- id: iskhod-ot-i-nferno-k-edemu
+  title: Исход от И нферно к Эдему
+  material: холст, масло
+  size: 70×100 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Исход от И нферно к Эдему. ХМ 70х 100 см 2007 г.   .jpg'
+
+- id: iskhod-3
+  title: Исход...
+  material: холст, масло
+  size: null
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Исход... ХМ 100х1000 см, 1997 г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: k-dalni-dalyam
+  title: К дальни далям
+  material: холст, масло
+  size: 40×30 см
+  year: 2021
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ К дальни далям. Хм40х30 см, 2021 г.   .JPG'
+
+- id: kamennyy-edem
+  title: Каменный Эдем
+  material: холст, масло
+  size: 70×100 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Каменный Эдем. ХМ 70х100см, 2007 г.   .jpg'
+
+- id: kitezhgrad
+  title: Китежград
+  material: холст, масло
+  size: null
+  year: 2003
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Китежград. ХМ 5070 см, 2003г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: kolesnik-po-volnam
+  title: Колёсник по волнам
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Колёсник по волнам. хМ 40х30 см, 2011г.   .JPG'
+
+- id: kolesnik-pod-zvezdami-po-volnam
+  title: Колёсник под звёздами по волнам
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Колёсник под звёздами по волнам. ХМ 40х30 см, 2011 г.   .JPG'
+
+- id: kochevnik-bez-sushi
+  title: Кочевник без суши
+  material: холст, масло
+  size: 100×100 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Кочевник без суши. Хм 100х100 см, 2004 г.   .jpg'
+
+- id: kochuyuschiy-ostrov
+  title: Кочующий остров
+  material: холст, масло
+  size: 100×100 см
+  year: 1996
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Кочующий остров. ХМ 100х100, 1996 г.  .jpg'
+  review: 'другая подпись к этой же картине: Кочующий странник. ХМ 100х100 см, 1997 г.'
+
+- id: krymskaya-bogoroditsa
+  title: Крымская Богородица
+  material: холст, масло
+  size: null
+  year: 2023
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Крымская Богородица. ХМ 2200х2600 см, 2023 г.   .JPG'
+  review: размер не указан или с опечаткой
+
+- id: kuuu
+  title: Кууу...
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Кууу... ХМ 30х40 см, 2012 г.   .JPG'
+
+- id: letuchiy-fregat-2015
+  title: Летучий фрегат 2015
+  material: холст, масло
+  size: 80×80 см
+  year: 2015
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ЛЕТУЧИЙ фРЕГАТ 2015. Хм 80Х80 СМ,2015г.    .jpg'
+
+- id: laboranty
+  title: Лаборанты
+  material: холст, масло
+  size: 70×100 см
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Лаборанты. ХМ 70х100 см, 1997 г.   .jpg'
+
+- id: ledovyy-drayv
+  title: Ледовый Драйв
+  material: холст, масло
+  size: 40×50 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Ледовый Драйв. ХМ 40х50 см. 2011 г.  .JPG'
+
+- id: letuchiy-fregat-2015-2
+  title: Летучий Фрегат - 2015
+  material: холст, масло
+  size: 40×30 см
+  year: 2015
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Летучий Фрегат - 2015. хм 40х30 см. 2015 г.  .jpg'
+
+- id: letuchiy-fregat
+  title: Летучий Фрегат
+  material: холст, масло
+  size: 80×80 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Летучий Фрегат. Хм 80х80 см, 2011 г..tif'
+
+- id: letuchiy-fregat-2
+  title: Летучий Фрегат
+  material: холст, масло
+  size: 50×50 см
+  year: 2025
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Летучий Фрегат. хМ 50х50 см, 2025 г.  .png'
+
+- id: letuchiy-gollandech
+  title: Летучий голландеч
+  material: холст, масло
+  size: 70×50 см
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Летучий голландеч. ХМ 70х50 см. 1997 г.  .jpg'
+
+- id: luna-izbushka-na-kurikh-nozhkakh
+  title: Луна Избушка на курьих ножках
+  material: null
+  size: 60×45 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Луна Избушка на курьих ножках 60х 45 см, 2007 г.   .jpg'
+  review: материал не указан
+
+- id: luna-alye-parusa
+  title: Луна, Алые Паруса
+  material: холст, масло
+  size: null
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Луна, Алые Паруса, ХМ 40х330 см,.jpg'
+  review: размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: magi-vulkanov
+  title: Маги вулканов
+  material: холст, масло
+  size: null
+  year: 2009
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Маги вулканов. ХМ 700х100 см. 2009 г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: manty
+  title: Манты
+  material: холст, масло
+  size: 50×60 см
+  year: 2012
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Манты. ХМ 50х60 см, 2012 г.     .tif'
+
+- id: mankhetten-1998
+  title: Манхеттен 1998
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Манхеттен 1998. ХМ 50х70 см, 1998 г.   .jpg'
+
+- id: mirazhi-predzerkalya
+  title: Миражи предзеркалья
+  material: холст, масло
+  size: 60×80 см
+  year: 2019
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Миражи  предзеркалья. ХМ 60х80 см. 2019 г.    .JPG'
+
+- id: miry-arrakana
+  title: Миры Арракана
+  material: холст, масло
+  size: 50×70 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Миры Арракана ХМ 50х70 см, 2005 г.   .bmp'
+
+- id: mlechnyy-put
+  title: Млечный Путь
+  material: холст, масло
+  size: 60×40 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Млечный Путь. ХМ 60х40 см, 2011 г.   .JPG'
+
+- id: mlechnyy-put-bazilika
+  title: Млечный путь, Базилика
+  material: холст, масло
+  size: 40×30 см
+  year: 2024
+  categories: [fantastika, sevastopol]
+  tags: []
+  source: ' фантастика/ Млечный путь, Базилика. ХМ 40х30 см 2024 г.   .JPG'
+
+- id: most-vymoschenyy-zheltym-kirpichem
+  title: Мост вымощеный жёлтым кирпичём
+  material: холст, масло
+  size: 60×80 см
+  year: 2014
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Мост вымощеный жёлтым кирпичём. ХМ 60х80 см, 2014 г.  .JPG'
+
+- id: na-rubine
+  title: На Рубине
+  material: холст, масло
+  size: 40×50 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ На Рубине. ХМ 40х50 см, 2006 г.   .jpg'
+
+- id: na-saturne
+  title: На Сатурне
+  material: холст, масло
+  size: 60×80 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ На Сатурне. ХМ 60х80 см. 2002 г.   .jpg'
+
+- id: na-yapete-saturn
+  title: На Япете. Сатурн
+  material: холст, масло
+  size: 60×80 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ На Япете. Сатурн. ХМ 60х80 см.2006 г.   .jpg'
+
+- id: nam-get
+  title: Нам--Гет
+  material: холст, масло
+  size: 80×10 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Нам--Гет. ХМ 80х10 см, 20-6 г.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: nautilus
+  title: Наутилус
+  material: холст, масло
+  size: 50×70 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Наутилус. ХМ 50х70 см, 2002 г.   .jpg'
+
+- id: neznayka-s-druzyami-varit-baranyu-pokhlebku-na-beregu-o-gurt
+  title: Незнайка с друзьями варит баранью похлёбку на берегу о гурцовой
+  material: null
+  size: null
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Незнайка с друзьями варит баранью похлёбку на берегу о гурцовой.jpg'
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: neznaykiny-mechtaniya
+  title: Незнайкины МЕЧТАНИЯ
+  material: холст, масло
+  size: 50×40 см
+  year: 2019
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Незнайкины МЕЧТАНИЯ. хМ 50х40 см, 2019 г.   .jpg'
+
+- id: nine-elfiytsy-baykery
+  title: Ниньё, Эльфийцы- байкеры
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Ниньё, Эльфийцы- байкеры.  ХМ 40х50 см, 2009 г.   .tif'
+
+- id: novye-mangry
+  title: Новые, Мангры
+  material: холст, масло
+  size: 90×120 см
+  year: 1998
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Новые, Мангры. Хм90х120 см, 1998 г.   .jpg'
+
+- id: odinochnoe-plavanie
+  title: Одиночное плавание
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Одиночное плавание. Хм 40х30 см. 2011 г.   .jpg'
+  review: 'возможно, та же картина, что и: Под звёздами, среди волн'
+
+- id: osnova-zhizni
+  title: Основа Жизни
+  material: холст, масло
+  size: null
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Основа Жизни. хМ 70х1000 см, 1997 г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: peschernyy-linkor
+  title: Пещерный линкор
+  material: холст, масло
+  size: 40×50 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Пещерный линкор. ХМ 40х50 см, 2011 г.   .JPG'
+
+- id: pioner-khobbit-kharri-i-antropomorf
+  title: Пионер хоббит Харри и Антропоморф
+  material: холст, масло
+  size: 50×40 см
+  year: 2016
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Пионер хоббит Харри и Антропоморф. ХМ 50х40 см, 2016 г.   .jpg'
+
+- id: pod-vodami-drevnykh-mayakov-kolokolov
+  title: Под Водами Древных Маяков- Колоколов
+  material: холст, масло
+  size: 80×60 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Под Водами Древных Маяков- Колоколов. ХМ 80х60 см, 2006г.   .jpg'
+  review: 'другая подпись к этой же картине: Риф, Туманный Колокол. ХМ 80х60 см, 2005 г.'
+
+- id: pod-partenitom
+  title: Под Партенитом
+  material: холст, масло
+  size: 80×50 см
+  year: 2012
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Под Партенитом. ХМ 80х50 см, 2012 г.   .JPG'
+
+- id: podledka
+  title: ПодЛёдка
+  material: холст, масло
+  size: 40×55 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ПодЛёдка. ХМ 40х55 см, 2007 г.  .jpg'
+
+- id: podvode-khersonesa
+  title: Подводье Херсонеса
+  material: холст, масло
+  size: 40×50 см
+  year: 2010
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Подводье Херсонеса. ХМ 40х50 см 2010 г.   .jpg'
+
+- id: podzemnyy-kreyser-na-bazu
+  title: Подземный Крейсер. На Базу
+  material: холст, масло
+  size: 40×50 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Подземный Крейсер. На Базу хм 40х50 см, 2011 г.   .JPG'
+
+- id: poznanie-kontakt
+  title: Познание-Контакт
+  material: холст, масло
+  size: 50×90 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Познание-Контакт. ХМ 50х90 см.  .jpg'
+  review: 'год не указан или с опечаткой; другая подпись к этой же картине: познание, контакт 05'
+
+- id: portal
+  title: Портал
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Портал. ХМ 30х40 см, 2006 г.   .jpg'
+
+- id: portal-2
+  title: Портал
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Портал. ХМ 40х30 см, 2006 г.   .JPG'
+
+- id: predvestnitsa-sveta
+  title: Предвестница Света
+  material: холст, масло
+  size: 40×30 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Предвестница Света. хМ 40х30 см, 3006 г.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: pridone-balaklavy
+  title: Придонье Балаклавы
+  material: холст, масло
+  size: 80×100 см
+  year: 2013
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Придонье Балаклавы. ХМ 80х100 см, 2013 г.    .JPG'
+
+- id: proterozoy
+  title: Протерозой
+  material: холст, масло
+  size: 60×100 см
+  year: 1997
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Протерозой. ХМ 60х100 см, 1997 г.   .jpg'
+
+- id: professor-fantast-dmitriy-volodikhin-mgu-moskva
+  title: Профессор, фантаст Дмитрий Володихин. МГУ, Москва
+  material: холст, масло
+  size: 50×40 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Профессор, фантаст Дмитрий Володихин. МГУ, Москва. ХМ 50х40 см.   .jpg'
+  review: год не указан или с опечаткой
+
+- id: roskon-2007
+  title: Роскон 2007...
+  material: холст, масло
+  size: 90×100 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ РОСКОН 2007... ХМ 90х100 см, 2007 г.   .jpg'
+
+- id: radost-pod-palmoy
+  title: Радость под пальмой
+  material: холст, масло
+  size: 80×60 см
+  year: 2005
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Радость под пальмой. ХМ 80х60см, 2005г.   .jpg'
+
+- id: robinzon-kruzo
+  title: Робинзон Крузо
+  material: холст, масло
+  size: 50×60 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Робинзон Крузо. ХМ 50х60 см, 2005 г.   .jpg'
+
+- id: rozhdenie-solnechnoy-sistemy
+  title: Рождение солнечной системы
+  material: холст, масло
+  size: 80×60 см
+  year: 2013
+  categories: [fantastika, sevastopol]
+  tags: []
+  source: ' фантастика/ Рождение солнечной системы. ХМ 80х60 см, 2013 г.   .tif'
+  review: 'другая подпись к этой же картине: Рождение Солнечной Системы. Хм 60х80 см, 2013 г.'
+
+- id: romashechka
+  title: Ромашечка
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Ромашечка. ХМ 30х40 см, 2013 г.   .jpg'
+  review: 'другая подпись к этой же картине: Ромашечная любительница. Хм40х30 см, 2007г.'
+
+- id: rubinovyy-sevastopol
+  title: Рубиновый Севастополь
+  material: холст, масло
+  size: 60×100 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Рубиновый Севастополь. ХМ 60х100 см, 2007 .jpg'
+
+- id: rusalka
+  title: Русалка
+  material: холст, масло
+  size: 50×70 см
+  year: 2015
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Русалка. ХМ 50х70 см. см, 2015 г.   .jpg'
+
+- id: sozidatel-mirov
+  title: Созидатель миров
+  material: холст, масло
+  size: 100×70 см
+  year: 2021
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ СОЗИДАТЕЛЬ МИРОВ. хм 100х70 см. 2021 г.    .JPG'
+
+- id: severnoe-siyanie-nad-yaltoy
+  title: Северное сияние над Ялтой
+  material: холст, масло
+  size: 60×90 см
+  year: 1999
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Северное сияние над Ялтой. ХМ 60х90 см, 1999 г..jpg'
+
+- id: simvol-very
+  title: Символ Веры
+  material: холст, масло
+  size: 70×50 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Символ Веры. Хм 70х50 см. 2004 г.   .jpg'
+
+- id: siniy-inversor
+  title: Синий инверсор
+  material: холст, масло
+  size: 50×60 см
+  year: 2009
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Синий инверсор. ХМ 50х60 см, 2009 г.   .jpg'
+
+- id: sozvezdie-ayu-dag-2011
+  title: Созвездие аю-даг 2011
+  material: холст, масло
+  size: 50×50 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Созвездие аю-даг 2011. ХМ 50х50 см, 2011 г.   .JPG'
+
+- id: spiralevidnaya-galaktika
+  title: Спиралевидная галактика
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Спиралевидная галактика. хМ 40х30 см. 2013 г.  .jpg'
+
+- id: start-pepelats-fasetochnyy
+  title: Старт, пепелац фасеточный
+  material: холст, масло
+  size: null
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Старт, пепелац фасеточный. ХМ №5х50 см, 2006 г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: trilunie
+  title: Трилуние
+  material: холст, масло
+  size: 35×45 см
+  year: 2013
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Трилуние. ХМ 35х45 см. 2013 г.   .JPG'
+
+- id: u-podnozhya-kara-daga
+  title: У подножья Кара-Дага
+  material: холст, масло
+  size: 50×70 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ У подножья Кара-Дага. ХМ 50х70 см. 2005 г.   .jpg'
+
+- id: fantasty-vsekh-stran-obedinyaytes
+  title: Фантасты всех стран, обьединяйтесь!!!
+  material: холст, масло
+  size: 50×60 см
+  year: 2014
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ ФАНТАСТЫ ВСЕХ СТРАН, ОБЬЕДИНЯЙТЕСЬ!!! хм 50х60 см, 2014 г.   .jpg'
+
+- id: festival-fantastiki-2007-praga
+  title: Фестиваль фантастики 2007, Прага
+  material: null
+  size: null
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Фестиваль фантастики 2007, Прага..JPG'
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой; афиша, а не картина; на ней указан 2006 год
+
+- id: khranitelnitsa-vechnosti
+  title: Хранительница Вечности
+  material: холст, масло
+  size: 40×80 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Хранительница Вечности. ХМ 40х80 см, 2007 г.   .jpg'
+
+- id: khranitelnitsa-beskonechnosti
+  title: Хранительница бесконечности
+  material: холст, масло
+  size: 40×35 см
+  year: 2017
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Хранительница бесконечности. Хм 40х35 см, 2017 г.   .JPG'
+
+- id: khroniki-ambera
+  title: Хроники Амбера
+  material: холст, масло
+  size: 40×50 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Хроники Амбера . хМ 40х50 см. 2004 г..jpg'
+
+- id: khroniki-ambera-2
+  title: Хроники Амбера
+  material: холст, масло
+  size: 40×50 см
+  year: 2003
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Хроники Амбера. ХМ 40х50 см, 2003 г.  .jpg'
+
+- id: tsatitsa-elfov
+  title: Цатица эльфов
+  material: холст, масло
+  size: 70×50 см
+  year: 2006
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Цатица эльфов. ХМ 70х50 см, 2006 г.   .jpg'
+  review: 'другая подпись к этой же картине: Эльфийскя царица. ХМ 80х60см 2009г.'
+
+- id: chernovik-s-lukyanenko
+  title: Черновик. С. Лукьяненко
+  material: холст, масло
+  size: 60×70 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Черновик. С. Лукьяненко. ХМ 60х70 см. 2006 г.   .jpg'
+
+- id: chernomorskiy-bychek-koltso-vsevlastya
+  title: Черноморский бычёк, Кольцо Всевластья
+  material: холст, масло
+  size: null
+  year: 2007
+  categories: [fantastika, koty]
+  tags: []
+  source: ' фантастика/ Черноморский бычёк, Кольцо Всевластья. ХМ 2007г.   .jpg'
+  review: размер не указан или с опечаткой
+
+- id: chernyy-prints
+  title: Чёрный принц
+  material: холст, масло
+  size: 70×50 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Чёрный принц. ХМ 70х50 см, 2002 г.   .jpg'
+
+- id: shakhta-na-priore
+  title: Шахта на Приоре
+  material: холст, масло
+  size: 50×35 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Шахта на Приоре. Хм 50х 35 см, 2006 г.   .jpg'
+
+- id: elfiyskiy-port
+  title: Элфийский порт
+  material: холст, масло
+  size: 40×50 см
+  year: 2016
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Элфийский порт. ХМ 40х50 см, 2016 г.   .JPG'
+
+- id: elfiyskie-ostrova
+  title: Эльфийские острова
+  material: холст, масло
+  size: 40×50 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эльфийские острова. ХМ 40х50 см, 2006 г.   .jpg'
+
+- id: elfius-plazmennye-miry
+  title: Эльфиус, Плазменные миры
+  material: холст, масло
+  size: 50×70 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эльфиус, Плазменные миры. ХМ 50х 70 см. 2005 г.   .jpg'
+
+- id: elfusgrad
+  title: Эльфусград
+  material: холст, масло
+  size: 40×50 см
+  year: 2002
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эльфусград. ХМ 40х50 см, 2002 г.   .jpg'
+
+- id: embriony
+  title: Эмбрионы
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эмбрионы. ХМ 30х40 см, 2006 г.   .jpg'
+
+- id: endemion
+  title: Эндемион
+  material: холст, масло
+  size: 60×80 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эндемион. ХМ 60х80 см. 2004г.   .jpg'
+
+- id: eskadra
+  title: Эскадра
+  material: холст, масло
+  size: 60×90 см
+  year: 2004
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ Эскадра. хМ 60х90 см, 2004г.   .jpg'
+
+- id: arrakan
+  title: Арракан
+  material: холст, масло
+  size: 50×70 см
+  year: 2003
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ арракан. ХМ 50х70 см. 2003 г.   .bmp'
+
+- id: artefaktum-na-plave
+  title: Артефактум на плаве
+  material: холст, масло
+  size: 70×100 см
+  year: 1998
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ артефактум на плаве. ХМ 70х100 см. 1998 г.   .jpg'
+
+- id: astrobaza
+  title: Астробаза
+  material: холст, масло
+  size: 80×60 см
+  year: null
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ астробаза.Хм 80х60 см 3003 г.   .bmp'
+  review: год не указан или с опечаткой
+
+- id: galakticheskie-miry
+  title: Галактические Миры
+  material: холст, масло
+  size: 80×50 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ галактические Миры. ХМ 80х50 см. 2007 г. .jpg'
+
+- id: evroskon
+  title: Евроскон
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ евроскон. ХМ 40х30 см. 2007г.   .bmp'
+
+- id: zvezdnyy-dozhd
+  title: Звёздный дождь
+  material: холст, масло
+  size: 50×70 см
+  year: 2005
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ звёздный дождь. ХМ 50х70 см. 2005 г.   .jpg'
+
+- id: zerkalnaya-glad
+  title: Зеркальная гладь
+  material: холст, масло
+  size: 40×55 см
+  year: 2007
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ зеркальная гладь. Хм 40х55 см. 2007 г.   .jpg'
+
+- id: potaennyy-gorod-kolesnik
+  title: Потаённый город, Колёсник
+  material: холст, масло
+  size: 40×50 см
+  year: 2020
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ потаённый город, Колёсник. хМ 40х50 см. 2020 г.   .JPG'
+
+- id: rozhdenie-sozdatelya-vselennykh
+  title: Рождение Создателя Вселенных
+  material: холст, масло
+  size: 100×60 см
+  year: 2001
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/ рождение Создателя Вселенных. ХМ 100х 60 см, 2001 г..jpg'
+
+- id: abservatoriya-vodokachka-v-kilen-balke
+  title: Абсерватория -Водокачка в Килен-Балке
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/Абсерватория -Водокачка в Килен-Балке. ХМ 40х30 см, 2011 г.   .JPG'
+
+- id: siyanie-nad-khuronom
+  title: Сияние над Хуроном
+  material: холст, масло
+  size: 50×100 см
+  year: 1996
+  categories: [fantastika]
+  tags: []
+  source: ' фантастика/Сияние над Хуроном. ХМ 50х100 см, 1996 г.   .jpg'
+
+- id: sevastopolskaya-ryzhenkaya-apollonovskaya-zelenukha
+  title: Севастопольская рыженькая Аполлоновская Зеленуха...
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Cевастопольская рыженькая Аполлоновская Зеленуха...   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: apollonovskiy-tyrschik
+  title: Аполлоновский Тырщик
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Аполлоновский Тырщик. Хм 30х40см 2009г.   .JPG
+
+- id: balaklavskiy-polunochnik
+  title: Балаклавский Полуночник
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [koty, sevastopol]
+  tags: []
+  source: КОТЫ/ Балаклавский Полуночник. ХМ 30х40см, 2017г.   .jpg
+
+- id: belochki-zakonchilis-ostalis-tolko-susliki
+  title: Белочки закончились. остались только суслики...
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Белочки закончились .остались только суслики... Хм 40х30см, 2008г.   .jpg
+
+- id: belochka-vzroslaya
+  title: Бэлочька взрослая
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Бэлочька взрослая. ХМ40х30 см 2008г.   .jpg
+
+- id: vecherniy-priboy
+  title: Вечерний прибой
+  material: холст, масло
+  size: 30×30 см
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Вечерний прибой. хМ 30х30 см, 20015 г.  .jpg
+  review: год не указан или с опечаткой
+
+- id: giperlunie-voskhod
+  title: Гиперлуние, восход
+  material: холст, масло
+  size: 30×30 см
+  year: 2019
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Гиперлуние, восход. ЖМ 30х30см, 2019г.   .JPG
+  review: материал записан как «ЖМ»
+
+- id: glyammuuurrr
+  title: Гляммуууррр...
+  material: холст, масло
+  size: 40×40 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Гляммуууррр... ХМ 40х40 см 2009 г.   .jpg
+  review: 'другая подпись к этой же картине: Глямурная кошечка. Хм 30х30 см, 2009г.'
+
+- id: gribnik-podvodnik
+  title: Грибник подводник
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Грибник подводник. ХМ 30х40 см, 2012 г.   .JPG
+
+- id: gubokovodnyy-svetyaschiysya-zhizneradostnyy-ugor
+  title: Губоководный светящийся жизнерадостный угорь
+  material: холст, масло
+  size: 50×40 см
+  year: 2006
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Губоководный светящийся жизнерадостный угорь. ХМ 50х40см, 2006г.   .jpg
+
+- id: dimchik-na-ploschadi-nakhimiva
+  title: Димчик на площади нахимива
+  material: холст, масло
+  size: 30×40 см
+  year: 2015
+  categories: [koty, sevastopol]
+  tags: []
+  source: КОТЫ/ Димчик на площади нахимива. Хм 30х40см 2015г.   .jpg
+
+- id: domashniy-fortochnik
+  title: Домашний форточник
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Домашний форточник. ХМ ХМ 40х30см 2008г.   .jpg
+
+- id: dymchatyy-balaklavets
+  title: Дымчатый Балаклавец
+  material: холст, масло
+  size: 40×30 см
+  year: 2020
+  categories: [koty, sevastopol]
+  tags: []
+  source: КОТЫ/ Дымчатый Балаклавец. ХМ 40х30см,2020г.   .JPG
+
+- id: ershistyy-usach
+  title: Ершистый усачь
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Ершистый усачь. ХМ 30х40см, 2006г.   .jpg
+
+- id: zlatozubka
+  title: Златозубка
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Златозубка. ХМ 30х40 см, 2012 г.   .JPG
+
+- id: zlatozubka-2
+  title: Златозубка
+  material: холст, масло
+  size: 40×30 см
+  year: 2010
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Златозубка. ХМ 40х30см. 2010г.   .jpg
+
+- id: zolotaya-vual
+  title: Золотая Вуаль
+  material: холст, масло
+  size: 40×30 см
+  year: 2013
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Золотая Вуаль. ХМ 40х30см, 2013г.   .JPG
+
+- id: zolotishechko
+  title: Золотишечко...
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Золотишечко... ХМ 40х30см, 2014г.   .JPG
+
+- id: ispolnitelnitsa-mechtaniy
+  title: Исполнительница мечтаний
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Исполнительница мечтаний. ХМ 40х30см 2006 г.   .jpg
+
+- id: istrorik
+  title: Истрорик
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Истрорик. ХМ 40х30см, 2014г.   .jpg
+
+- id: kiskina-lyubov
+  title: Кискина ЛюбоВ
+  material: холст, масло
+  size: 30×40 см
+  year: 2010
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Кискина ЛюбоВ. ХМ 30х40 см, 2010г.   .jpg
+
+- id: kot-vasisualiy
+  title: Кот Васисуалий
+  material: холст, масло
+  size: 40×30 см
+  year: 2017
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Кот Васисуалий. Хм 40х30см, 2017г.   .jpg
+
+- id: kotenok-mostik
+  title: Котёнок Мостик
+  material: холст, масло
+  size: 35×35 см
+  year: 2018
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Котёнок Мостик. ХМ 35х35см, 2018г.   .JPG
+
+- id: koshechka-romashechka
+  title: Кошечка-Ромашечка...
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Кошечка-Ромашечка...   .JPG
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: krymsaya-pionovaya-mayskaya-babochka-na-pione
+  title: Крымсая пионовая майская бабочка на пионе
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Крымсая пионовая майская бабочка на пионе. ХМ 40х30см 2009г.   .jpg
+
+- id: krymskie-podsolnukhovye-babochki
+  title: Крымские подсолнуховые бабочки
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Крымские подсолнуховые бабочки. ХМ 40х30см 2011г.   .jpg
+
+- id: kukusik
+  title: Кукусик
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Кукусик. ХМ 40х30см, 2007г.   .JPG
+
+- id: luzha-i-kotenok
+  title: Лужа и котёнок
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Лужа и котёнок.jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: lyuska
+  title: Люська
+  material: холст, масло
+  size: 30×40 см
+  year: 2015
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Люська. ХМ 30х40см, 2015г.  .jpg
+  review: 'возможно, та же картина, что и: Собацюндра'
+
+- id: na-kukhne
+  title: На кухне
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ На кухне. ХМ 40х30см, 2012г.   .JPG
+
+- id: pyzhik-zelenoglazyy
+  title: Пыжик зеленоглазый
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Пыжик зеленоглазый. ХМ 40х30см  2009г.   .jpg
+
+- id: rozovo-zolotistaya-rybka
+  title: Розово-золотистая рыбка
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Розово-золотистая рыбка.   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: ryba-kot
+  title: Рыба-Кот
+  material: холст, масло
+  size: 30×40 см
+  year: 2010
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Рыба-Кот. ХМ 30х40см, 2010г.   .JPG
+
+- id: ryzhenkiy-lesnichek
+  title: Рыженький лесничёк
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Рыженький лесничёк.   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: ryzhiy-khaker
+  title: Рыжий Хакер
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Рыжий Хакер.   .JPG
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: svastopolskiy-apollonovskiy-kamyakha
+  title: Свастопольский Аполлоновский Камяха
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Свастопольский Аполлоновский Камяха. ХМ 30х40см, 2012г..JPG
+
+- id: sevastopolskaya-apollonovskaya-printsessa
+  title: Севастопольская Аполлоновская Принцесса
+  material: холст, масло
+  size: 45×30 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Севастопольская Аполлоновская Принцесса. ХМ45х30см, 2012г.   .JPG
+
+- id: sevastopolskaya-sapungoskaya-lesnaya-tsarevna
+  title: Севастопольская Сапунгоская Лесная царевна
+  material: холст, масло
+  size: 40×30 см
+  year: 2011
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Севастопольская Сапунгоская Лесная царевна. ХМ 40х30см, 2011г.   .JPG
+
+- id: sevastopolskaya-chernomorskaya-skalyariya
+  title: Севастопольская Черноморская скалярия
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Севастопольская Черноморская скалярия. ХМ 40х30 см, 2009г.   .jpg
+
+- id: sevastopolskaya-zolotaya-radostnaya-apollonoskaya-zelenukha
+  title: Севастопольская золотая радостная Аполлоноская зеленуха
+  material: холст, масло
+  size: 30×20 см
+  year: 2025
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Севастопольская золотая радостная Аполлоноская зеленуха. ХМ 30х20 см 2025г.   .jpg
+
+- id: sevastopolskie-troitskie-kotenki
+  title: Севастопольские Троицкие котёнки
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Севастопольские Троицкие котёнки. ХМ 30х40см, 2017г.   .JPG
+
+- id: sevastopolskiy-morskoy-kotik-pyzik
+  title: Севастопольский морской котик Пызик
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [koty, sevastopol]
+  tags: []
+  source: КОТЫ/ Севастопольский морской котик Пызик. ХМ 40х30 см, 2012 г.   .JPG
+  review: 'другая подпись к этой же картине: Севастопольский рыженнький моркой котик Пызик. ХМ40х30см, 2008г.'
+
+- id: sobatsyundra
+  title: Собацюндра
+  material: холст, масло
+  size: 40×30 см
+  year: 2015
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Собацюндра. ХМ 40х30 см, 2015 г.  .jpg
+  review: 'возможно, та же картина, что и: Люська'
+
+- id: strekozyaka
+  title: Стрекозяка
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Стрекозяка. ХМ 40х30см, 2012г.   .JPG
+
+- id: sytyy-barin
+  title: Сытый барин
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Сытый барин. ХМ 40х30см, 2007г.   .jpg
+
+- id: khersonesit-na-semkakh-filma-buratino
+  title: Херсонесит на съёмках фильма Буратино...
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Херсонесит на съёмках фильма Буратино....   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: khersonesit
+  title: Херсонесит
+  material: холст, масло
+  size: 40×30 см
+  year: 2012
+  categories: [koty, sevastopol]
+  tags: []
+  source: КОТЫ/ Херсонесит. ХМ 40х30см, 2012г.  .JPG
+
+- id: khitryy-karasik
+  title: Хитрый Карасик
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Хитрый Карасик. ХМ 30х40 см, 2013 г.   .JPG
+
+- id: khozyain-romashek
+  title: Хозяин ромашек
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Хозяин ромашек. ХМ 40х30см, 2009г.   .jpg
+
+- id: chernomorskaya-rybachka
+  title: Черноморская Рыбачка
+  material: холст, масло
+  size: 40×30 см
+  year: 2020
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Черноморская Рыбачка. ХМ 40х30см 2020г.   .JPG
+
+- id: chernomorskaya-vualekhvostka
+  title: Черноморская вуалехвостка
+  material: холст, масло
+  size: 40×30 см
+  year: 2019
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Черноморская вуалехвостка. ХМ 40х30см . 2019г.   .JPG
+
+- id: chernomoskiy-sevatopolskiykarasik
+  title: Черномоский Севатопольскийкарасик
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Черномоский Севатопольскийкарасик. ХМ 40х30см , 2006г.   .jpg
+
+- id: shkiper-levoy-ruki
+  title: Шкипер левой руки
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ Шкипер левой руки. ХМ 30х40см, 2012г.   .jpg
+
+- id: kot-mostik-na-mostu
+  title: Кот Мостик на мосту
+  hidden: true
+  material: null
+  size: null
+  year: 2018
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ кот Мостик на мосту. 2018г..jpg
+  review: материал не указан; размер не указан или с опечаткой
+
+- id: sevastopolskiy-ryzhiy-kotik-na-poberezhe
+  title: Севастопольский рыжий котик на побережье
+  material: холст, масло
+  size: 30×40 см
+  year: 2016
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ севастопольский рыжий котик на побережье. ХМ 30х40см, 2016г.   .jpg
+
+- id: sirenevenkaya-ribka
+  title: Сиреневенькая Рибка
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ сиреневенькая Рибка.   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: shkiper-pravoy-ruki
+  title: Шкипер Правой руки
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [koty]
+  tags: []
+  source: КОТЫ/ шкипер Правой руки. ХМ 30х40 см, 2012 г.   .jpg
+
+- id: bez-nazvaniya-3
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-4
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0826 - копия.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-5
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0827 - копия.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-6
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0828.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-7
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0829.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-8
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0830.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-9
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0831.JPG
+  review: нет названия
+
+- id: bez-nazvaniya-10
+  title: Без названия
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/DSC_0832.JPG
+  review: нет названия
+
+- id: polunochnyy-magistr
+  title: Полуночный магистр
+  material: холст, масло
+  size: 40×30 см
+  year: 2016
+  categories: [koty]
+  tags: []
+  source: КОТЫ/Полуночный магистр. ХМ 40х30см 2016г.   .jpg
+
+- id: sevastopolskaya-apollonovskaya-zelenukha
+  title: Севастопольская Аполлоновская Зеленуха
+  material: холст, масло
+  size: 40×30 см
+  year: 2019
+  categories: [koty]
+  tags: []
+  source: КОТЫ/Севастопольская Аполлоновская Зеленуха. ХМ 40х 30см, 2019г.   .JPG
+
+- id: sevastopolskiy-morskoy-ryzhenkiy-kotik
+  title: Севастопольский морской рыженький котик
+  material: null
+  size: null
+  year: null
+  categories: [koty]
+  tags: []
+  source: КОТЫ/Севастопольский морской рыженький котик.   .jpg
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой
+
+- id: vpered-k-neizvedannomu
+  title: Вперёд, К Неизведанному
+  material: холст, масло
+  size: 50×70 см
+  year: 1998
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/  Вперёд, К Неизведанному. ХМ 50х70 см. 1998 г..jpg
+
+- id: akveduk-v-chernorechi
+  title: Акведук в Черноречьи
+  material: холст, масло
+  size: 40×50 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Акведук в Черноречьи. ХМ 40х50см.   .JPG
+  review: год не указан или с опечаткой
+
+- id: apollonova
+  title: Аполлонова
+  material: холст, масло
+  size: 30×45 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлонова .ХМ 30х45см, 2018г.   .JPG
+
+- id: apollonovka-2008
+  title: Аполлоновка 2008
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка 2008. ХМ 30х40см. 2008.   .jpg
+
+- id: apollonovka-zurbagan
+  title: Аполлоновка, Зурбаган
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка, Зурбаган. ХМ 30х40см, 2008г.   .jpg
+
+- id: apollonovka-krasnye-kryshi
+  title: Аполлоновка, Красные крыши
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка, Красные крыши. ХМ 30х40 см, 2011 г.   .JPG
+
+- id: apollonovka-plyazh-sobaka-yalik
+  title: Аполлоновка, пляж Собака, ялик
+  material: холст, масло
+  size: 30×40 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка, пляж Собака, ялик. ХМ 30х40 см, 2016 г.   .jpg
+
+- id: apollonovka-plyazh-sobaka-luna
+  title: Аполлоновка, пляж собака, Луна...
+  material: холст, масло
+  size: 40×30 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка, пляж собака,  Луна.. ХМ 40х30.см 2016г.   .jpg
+
+- id: apollonovka
+  title: Аполлоновка
+  material: холст, масло
+  size: 30×40 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновка. ХМ 30х40 см, 2019 г.   .jpg
+
+- id: apollonovsa-sobaka
+  title: Аполлоновса, Собака
+  material: холст, масло
+  size: 30×20 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновса, Собака. ХМ 30х20 см, 2020г.   .JPG
+
+- id: apollonovskiy-tyrschik-2
+  title: Аполлоновский Тырщик
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Аполлоновский Тырщик. Хм 30х40см 2009г.   .JPG
+
+- id: bk-aleksandr-vtoroy
+  title: БК Александр Второй
+  material: холст, масло
+  size: 35×40 см
+  year: 2015
+  categories: [sevastopol, korabli]
+  tags: []
+  source: Севастополь/ БК Александр Второй. ХМ,35х40 см, 2015 г..jpg
+  review: 'другая подпись к этой же картине: Броненосцы Севастополя. ХМ 28х30 см 2015 г.'
+
+- id: balaklava-spit
+  title: Балаклава спит...
+  material: холст, масло
+  size: 30×40 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклава спит... ХМ 30х40см   .jpg
+  review: год не указан или с опечаткой
+
+- id: balaklava-vodolazka
+  title: Балаклава, Водолазка
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклава, Водолазка. ХМ 30х40 см, 2011г.   .JPG
+
+- id: balaklava-vodolazka-2
+  title: Балаклава, Водолазка
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклава, Водолазка. ХМ30х40см, 2009Г.   .jpg
+  review: 'другая подпись к этой же картине: Яик, Водолазка, Балаклава. ХМ 30х40 см, 2009 г.'
+
+- id: balaklava-noch-ulitsa-fonar-apteka
+  title: Балаклава, Ночь, улица, фонарь, аптека
+  material: холст, масло
+  size: 40×50 см
+  year: 2013
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклава, Ночь, улица, фонарь, аптека. ХМ 40х50 см, 2013Г.   .JPG
+
+- id: balaklava-shkola-vodolazov-mys-ay-ya
+  title: Балаклава, школа водолазов, мыс Ай-Я
+  material: холст, масло
+  size: 45×35 см
+  year: 2025
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклава, школа водолазов, мыс Ай-Я. ХМ45х35см, 2025г.   .JPG
+
+- id: balaklavskie-dali
+  title: Балаклавские Дали
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклавские Дали. ХМ 30х40см. 2013г.  .JPG
+
+- id: balaklavskie-dali-2
+  title: Балаклавские Дали
+  material: холст, масло
+  size: 35×40 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклавские Дали. ХМ 35х40см, 2008г..jpg
+
+- id: balaklavskie-dali-3
+  title: Балаклавские дали
+  material: холст, масло
+  size: 40×25 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Балаклавские дали. ХМ 40х25см, 2021г.   .jpg
+
+- id: bolshaya-sevastopolskaya-tropa-olenenok
+  title: Большая Севастопольская тропа, оленёнок
+  material: холст, масло
+  size: 35×40 см
+  year: 2024
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Большая Севастопольская тропа, оленёнок. Хм 35х40 см. 2024 г..png
+
+- id: boshaya-sevastopolskaya-tropa-zateryannyy-mir
+  title: Бошая Севастопольская тропа, Затерянный мир
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Бошая Севастопольская тропа, Затерянный мир. ХМ 30х40 см, 2021 г..JPG
+
+- id: v-apollonovke
+  title: В Аполлоновке
+  material: холст, масло
+  size: 30×45 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ В Аполлоновке. ХМ 30х45см, 2019г.    .JPG
+
+- id: v-kshakovoy-balke
+  title: В Кшаковой балке
+  material: холст, масло
+  size: 30×40 см
+  year: 2013
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ В Кшаковой балке. ХМ 30х40 см, 2013 г.   .JPG
+
+- id: v-sevastopole
+  title: В Севастополе
+  material: холст, масло
+  size: 40×30 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ В СЕВАСТОПОЛЕ, ХМ 40х30 см. 2016 г.   .JPG
+  review: 'другая подпись к этой же картине: Севастополь. ХМ 40х30 см. 2019г,40х30см.'
+
+- id: v-strane-durakov
+  title: В Стране дураков
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ В Стране дураков. хМ 40х30 см .2009 г.   .jpg
+  review: 'другая подпись к этой же картине: Туманный колокол в стране дураков. ХМ 40х30см 2010г.'
+
+- id: veecher-na-sevastopolskom-reyde
+  title: Веечер на Севастопольском рейде
+  material: холст, масло
+  size: 65×80 см
+  year: 2007
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Веечер на Севастопольском рейде. ХМ 65х80см2оо7г.   .bmp
+  review: 'другая подпись к этой же картине: вечер на рейде 98'
+
+- id: vesna-v-khersonese
+  title: Весна в Херсонесе
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Весна в Херсонесе. ХМ30х40см, 2009 г.   .JPG
+  review: 'возможно, та же картина, что и: Весна на Херсонесе'
+
+- id: vesna-na-fiolente
+  title: Весна на Фиоленте
+  material: холст, масло
+  size: 25×30 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Весна на Фиоленте. ХМ 25х30 см, 2020 г.  .JPG
+
+- id: vesna-na-khersonese
+  title: Весна на Херсонесе
+  material: холст, масло
+  size: 30×40 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Весна на Херсонесе. ХМ 30х40 см, 2015 г.   .JPG
+  review: 'возможно, та же картина, что и: Весна в Херсонесе'
+
+- id: vecher-na-reyde
+  title: Вечер на рейде
+  material: холст, масло
+  size: 60×80 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Вечер на рейде. ХМ 60х80 см, 2016г.  .jpg
+
+- id: vecher-reyd-sevastopolya
+  title: Вечер. Рейд Севастополя
+  material: холст, масло
+  size: 30×40 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Вечер. Рейд Севастополя. ХМ 30х40 см, 2018 г.   .jpg
+
+- id: vladimirskiy-sobor-na-khersonese
+  title: Владимирский собор на Херсонесе
+  material: холст, масло
+  size: 20×50 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Владимирский собор на Херсонесе. Хм 20х50 см, 2020 г.   .JPG
+  review: 'возможно, та же картина, что и: Херсонес, Владимирский собор'
+
+- id: georgievskiy-khram-na-fiolente
+  title: Георгиевский Храм на Фиоленте
+  material: холст, масло
+  size: 25×25 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Георгиевский Храм на Фиоленте. ХМ 25х25см, 2020г.  .JPG
+
+- id: grafskaya-pristan
+  title: Графская Пристань
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Графская Пристань. ХМ 30х40см, 2021 г.   .JPG
+
+- id: grafskaya-pristan-sevastopol
+  title: Графская пристань Севастополь
+  material: холст, масло
+  size: 12×20 см
+  year: 2024
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Графская пристань Севастополь. ХМ 12х20см, 2024г.   .jpg
+
+- id: grafskaya-pristan-2
+  title: Графская пристань
+  material: холст, масло
+  size: 20×20 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Графская пристань. ХМ 20х20см, 2020г.   .JPG
+
+- id: grafskaya-pristan-3
+  title: Графская пристань
+  material: холст, масло
+  size: 30×40 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Графская пристань. ХМ 30х40см, 2008г.   .jpg
+
+- id: gusiki-na-rechke-pod-mostom
+  title: Гусики на речке под мостом
+  material: холст, масло
+  size: 40×50 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Гусики на речке под мостом.  ХМ 40х50 см, 2017 г.    .JPG
+
+- id: drakoniy-mostik
+  title: Драконий Мостик
+  material: холст, масло
+  size: 30×40 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Драконий Мостик. ХМ 30х40см, 2020г.   .JPG
+
+- id: ekaterininskaya-arkada
+  title: Екатерининская Аркада
+  material: холст, масло
+  size: 20×45 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Екатерининская Аркада. хМ 20х45 см. 2021 г.   .jpg
+
+- id: zateryannyy-mir
+  title: Затерянный Мир
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Затерянный Мир. ХМ 30х40 см.2017 г.   .jpg
+
+- id: inzhenerka
+  title: Инженерка
+  material: холст, масло
+  size: 30×45 см
+  year: 2010
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Инженерка. ХМ 30х45 см, 2010 г.   .jpg
+
+- id: istoricheskiy-bulvar-matrsskiy-klub
+  title: Исторический бульвар, Матрсский клуб
+  material: холст, масло
+  size: 40×30 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Исторический бульвар, Матрсский клуб. ХМ 40х30см, 2018г.   .JPG
+
+- id: kolokol-v-georgievskom-monastyre-na-fiolente
+  title: Колокол в Георгиевском монастыре на Фиоленте
+  material: холст, масло
+  size: 20×20 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Колокол в Георгиевском монастыре на Фиоленте. ХМ 20х20 см, 2016 г.   .jpg
+
+- id: konstantinovskaya-batareya-yalik
+  title: Константиновская батарея, ялик
+  material: холст, масло
+  size: 30×40 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Константиновская батарея, ялик. ХМ 30х40 см,2016 г.   .jpg
+
+- id: konstantinovskaya-batareya
+  title: Константиновская батарея
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Константиновская батарея. ХМ 30х40см. 2006г..jpg
+
+- id: luna-reyd-sevastopolya
+  title: Луна, рейд Севастополя
+  material: холст, масло
+  size: 40×50 см
+  year: 2019
+  categories: [sevastopol, korabli]
+  tags: []
+  source: Севастополь/ Луна, рейд Севастополя. ХМ 40х50 см, 2019г.   .JPG
+  review: 'другая подпись к этой же картине: Рейд Севастополя Луна. ХМ 30х40 см. 2019 г.'
+
+- id: lunanad-khersonesom
+  title: Лунанад херсонесом
+  material: холст, масло
+  size: 30×40 см
+  year: 2006
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Лунанад херсонесом. хм 30х40 см, 2006 г.   .jpg
+  review: 'другая подпись к этой же картине: Херсонес, Луна, туманный колокол. ХМ 30х40см. 2010г.'
+
+- id: maki-na-fiolente
+  title: Маки на фиоленте
+  material: холст, масло
+  size: 40×50 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маки на фиоленте. ХМ 40х50 см, 2020 г.  .JPG
+
+- id: malakhov-kurgan-storozhevaya-bashnya
+  title: Малахов Курган, сторожевая башня
+  material: холст, масло
+  size: 27×35 см
+  year: 2001
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Малахов Курган, сторожевая башня. хМ 27х35 см, 2001 г.   .jpg
+
+- id: mayak-na-fiolente
+  title: Маяк на Фиоленте
+  material: холст, масло
+  size: 60×80 см
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маяк на Фиоленте. ХМ 60х80 см, 2023 г.   .JPG
+
+- id: mayak-na-myse-khersones
+  title: Маяк на мысе Херсонес
+  material: холст, масло
+  size: 40×30 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маяк на мысе Херсонес. ХМ 40х30см 2019г.   .JPG
+
+- id: mayak-na-myse-khersones-2
+  title: Маяк на мысе Херсонес
+  material: холст, масло
+  size: 40×60 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маяк на мысе Херсонес. ХМ 40х60 см, 2019 г.   .jpg
+
+- id: mayak-na-myse-khersones-3
+  title: Маяк на мысе Херсонес
+  material: холст, масло
+  size: 50×35 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маяк на мысе Херсонес. ХМ 50х 35см.   .JPG
+  review: год не указан или с опечаткой
+
+- id: mayak-na-myse-khersones-4
+  title: Маяк на мысе херсонес
+  material: холст, масло
+  size: 40×30 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Маяк на мысе херсонес. ХМ 40х30см, 2020г.  .jpg
+
+- id: mikhaylovskaya-batareya-2
+  title: Михайловская Батарея
+  material: холст, масло
+  size: 35×45 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Михайловская Батарея.  ХМ 35х45 см, 2015 г.  .jpg
+
+- id: mikhaylovskaya-batareya-3
+  title: Михайловская Батарея
+  material: холст, масло
+  size: 20×40 см
+  year: 2024
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Михайловская Батарея. ХМ 20х40 см, 2024 г.   .jpg
+  review: 'другая подпись к этой же картине: Севастополь, Михайловская батарея. ХМ 45х25см.'
+
+- id: mikhaylovskaya-batareya-4
+  title: Михайловская батарея
+  material: холст, масло
+  size: 30×40 см
+  year: 2007
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Михайловская батарея. хМ 30х40 см. 2007 г.   .jpg
+
+- id: mys-ay-ya-shalanda
+  title: Мыс Ай-Я, шаланда
+  material: холст, масло
+  size: 30×25 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Мыс Ай-Я , шаланда. ХМ 30х25см.   .JPG
+  review: год не указан или с опечаткой
+
+- id: mys-ay-ya-chembalo
+  title: Мыс Ай-Я, Чембало
+  material: холст, масло
+  size: 20×30 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Мыс Ай-Я, Чембало. ХМ 20х30 см, 2019 г.  .JPG
+
+- id: na-grafskoy-pristani
+  title: На Графской Пристани
+  material: холст, масло
+  size: 20×30 см
+  year: 2024
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На Графской Пристани. ХМ 20х30 см, 2024 г.   .jpg
+
+- id: na-inzhire
+  title: На Инжире
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На Инжире. ХМ 30х40 см 2021 г.   .JPG
+
+- id: na-primorskom-bulvare-v-sevastopole
+  title: На Приморском Бульваре в Севастополе
+  material: холст, масло
+  size: 40×30 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На Приморском Бульваре в Севастополе. ХМ 40х30см, 2021г.   .JPG
+
+- id: na-primorskom-bulvare
+  title: На Приморском бульваре
+  material: холст, масло
+  size: 45×35 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На Приморском бульваре. ХМ 45х35см, 2018г.   .JPG
+
+- id: na-yashmovom-plyazhe
+  title: На Яшмовом пляже
+  material: холст, масло
+  size: 40×30 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На Яшмовом пляже. ХМ 40х30 см, 2018 г.   .jpg
+
+- id: na-myse-fiolnet
+  title: На мысе Фиолнет
+  material: холст, масло
+  size: null
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На мысе Фиолнет. ХМ 3040 см, 2021г.   .JPG
+  review: размер не указан или с опечаткой
+
+- id: na-naberezhnoy-kornilova
+  title: На набережной Корнилова
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На набережной Корнилова. ХМ 30х40 см, 2011 г.   .JPG
+
+- id: na-naberezhnoy-kornilova-2
+  title: На набережной Корнилова
+  material: холст, масло
+  size: 30×40 см
+  year: 2012
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На набережной Корнилова. ХМ 30х40 см, 2012 г   .jpg
+  review: 'другая подпись к этой же картине: Набережная Корнилова. ХМ 30х40 см, 2016 г.'
+
+- id: na-ulitse-geroev-sevastopolya
+  title: На улице Героев Севастополя
+  material: холст, масло
+  size: 30×40 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ На улице Героев Севастополя. ХМ 30х40 см, 2015 г..jpg
+
+- id: naberezhnaya-kornilova-dvorets-pionerov-delfinariy
+  title: Набережная Корнилова, дворец Пионеров, Делфинарий
+  material: холст, масло
+  size: null
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Набережная Корнилова, дворец Пионеров, Делфинарий. ХМ ;0х50см 2020г..JPG
+  review: размер не указан или с опечаткой
+
+- id: naberezhnaya-kornilova
+  title: Набережная Корнилова
+  material: холст, масло
+  size: 25×45 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Набережная Корнилова. ХМ 25х45 см. 2020 г.  .JPG
+
+- id: naberezhnaya-kornilova-2
+  title: Набережная Корнилова
+  material: холст, масло
+  size: 35×45 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Набережная Корнилова. ХМ 35х45см. 2021г.я  .JPG
+
+- id: noch-luna-bazilika
+  title: Ночь, Луна, Базилика
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Ночь, Луна, Базилика. Х М 30х40 см, 2021 г.   .JPG
+
+- id: osnovanie-mosta-cherez-reyd
+  title: Основание моста через рейд
+  material: холст, масло
+  size: 30×40 см
+  year: 2002
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Основание моста через рейд. Хм 30х40 см, 2002г..JPG
+
+- id: pamyatnik-zatoplennym-korablyam
+  title: Памятник Затопленным кораблям
+  material: холст, масло
+  size: 40×30 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Памятник Затопленным кораблям. ХМ 40х30 см, 2018 г.   .JPG
+  review: 'другая подпись к этой же картине: Севастополь. ХМ 40х30 см, 2022 г.'
+
+- id: pamyatnik-zatoplennym-korablyam-2
+  title: Памятник Затопленным кораблям
+  material: холст, масло
+  size: 40×30 см
+  year: 2006
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Памятник Затопленным кораблям. ХМ 40х30см. 2006г.   .jpg
+
+- id: paradnyy-vkhod-v-balaklavu
+  title: Парадный вход в Балаклаву
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Парадный вход в Балаклаву. ХМ 30х40 см, 2017 г.   .jpg
+
+- id: paradnyy-vkhod-na-malakhov-kurgan
+  title: Парадный вход на Малахов Курган
+  material: холст, масло
+  size: 30×40 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Парадный вход на Малахов Курган. ХМ 30х40см, 2020г.   .JPG
+
+- id: pod-mlechny-putem
+  title: Под Млечны путём
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Под Млечны путём. ХМ 40х30см, 2009г..jpg
+
+- id: pozdniy-vecher-v-den-vmf
+  title: Поздний вечер в День ВМФ
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Поздний вечер в День ВМФ. ХМ40х30см, 2008г.   .jpg
+
+- id: rybatskie-shalandy-v-apollonovke
+  title: Рыбацкие шаланды в Аполлоновке
+  material: холст, масло
+  size: 30×45 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Рыбацкие шаланды в Аполлоновке. ХМ 30х45 см. 2015 г.   .jpg
+
+- id: rybkolkhoz-v-apollonovke
+  title: Рыбколхоз в Аполлоновке
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Рыбколхоз в Аполлоновке. ХМ 30х40см, 2011г..jpg
+
+- id: rybkolkhoz-v-apollonovke-2
+  title: Рыбколхоз в Аполлоновке
+  material: холст, масло
+  size: 30×40 см
+  year: 2010
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Рыбколхоз в Аполлоновке. хМ 30х40 см, 2010 г.   .JPG
+
+- id: samolet-kalinina-nad-sevastopolem
+  title: Самолёт Калинина над Севастополем
+  material: холст, масло
+  size: 45×60 см
+  year: 2014
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Самолёт Калинина над Севастополем. ХМ 45х60 см, 2014г.   .jpg
+  review: 'возможно, та же картина, что и: самолёт Калинина. Хм'
+
+- id: sapun-gora-pervyy-vinomaterial
+  title: Сапун- Гора, первый виноматериал
+  material: холст, масло
+  size: 40×50 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Сапун- Гора, первый виноматериал. ХМ 40х50 см, 2019 г.  .jpg
+  review: 'возможно, та же картина, что и: Полуторка на Сапун'
+
+- id: sapun-gora
+  title: Сапун-Гора
+  material: холст, масло
+  size: 40×50 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Сапун-Гора. ХМ 40х50см 2019 г.  .jpg
+
+- id: sevastopl-khersones-bazilika
+  title: Севастопль. Херсонес, Базилика
+  material: холст, масло
+  size: 30×40 см
+  year: 2003
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастопль .Херсонес, Базилика. Хм 30х40см, 2003г.   .jpg
+
+- id: sevastopl-khersones-bazilika-luna
+  title: Севастопль, Херсонес, Базилика, Луна
+  material: холст, масло
+  size: null
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастопль, Херсонес, Базилика, Луна. ХМ ;0х25см, 2023г.   .jpg
+  review: размер не указан или с опечаткой
+
+- id: sevastopol-zurbagan
+  title: Севастополь Зурбаган
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь Зурбаган. ХМ 40х30см 2008г.   .jpg
+
+- id: sevastopol-svet-mayaka
+  title: Севастополь Свет маяка
+  material: холст, масло
+  size: 40×50 см
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь Свет маяка. ХМ 40х50 см. 2019 г.   .JPG
+
+- id: sevastopol-apollnovka-sobaka
+  title: Севастополь, Аполлновка, Собака
+  material: холст, масло
+  size: 40×30 см
+  year: 2007
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Аполлновка,Собака. ХМ 40х30см. 2007г.   .jpg
+
+- id: sevastopol-apollonovka-2
+  title: Севастополь, Аполлоновка
+  material: холст, масло
+  size: 50×70 см
+  year: 2025
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Аполлоновка. ХМ 50х70см, 2025г.   .jpg
+
+- id: sevastopol-delfinariy-dvorets-pionerov
+  title: Севастополь, Делфинарий, Дворец Пионеров
+  material: холст, масло
+  size: 50×35 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Делфинарий, Дворец Пионеров. ХМ 50х35см, 2020г.   .jpg
+
+- id: sevastopol-ekatirininskaya-arkada
+  title: Севастополь, Екатирининская аркада
+  material: холст, масло
+  size: 20×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Екатирининская аркада. ХМ 20х40см, 2021г.   .jpg
+
+- id: sevastopol-mikhaylovskaya-batareya
+  title: Севастополь, Михайловская батарея
+  material: холст, масло
+  size: 45×25 см
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Михайловская батарея. ХМ45х25см . 2023г.    М.jpg
+
+- id: sevastopol-pervyy-gordskoy-tsiganskiy-tunel
+  title: Севастополь, Первый гордской (Циганский) тунель
+  material: холст, масло
+  size: 40×25 см
+  year: null
+  categories: [sevastopol, korabli]
+  tags: []
+  source: Севастополь/ Севастополь, Первый гордской (Циганский) тунель. ХМ 40х25 см.   .jpg
+  review: 'год не указан или с опечаткой; другая подпись к этой же картине: Первый Севастопольский (Циганский) тоннель. ХМ;5х30 см, 2023 г.; возможно, та же картина, что и: Первый севастопольский тоннель (цыганский)'
+
+- id: sevastopol-primorskiy-bulvar
+  title: Севастополь, Приморский Бульвар
+  material: холст, масло
+  size: 25×45 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Приморский Бульвар. Хм25х45см, 2021г.   .jpg
+
+- id: sevastopol-primoskiy-bulvar
+  title: Севастополь, Примоский Бульвар
+  material: холст, масло
+  size: 45×25 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Примоский Бульвар. ХМ 45х25см, 2020г..jpg
+
+- id: sevastopol-ushakovka-mikhaylovskaya-batareya
+  title: Севастополь, Ушаковка, михайловская батарея
+  material: холст, масло
+  size: 20×30 см
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Ушаковка, михайловская батарея. ХМ 20х30см, 2023г.   .jpg
+
+- id: sevastopol-fiolent-mys-vinogradnyy
+  title: Севастополь, Фиолент, мыс Виноградный
+  material: холст, масло
+  size: 40×20 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Фиолент, мыс Виноградный. ХМ, 40х20см. 2020г..JPG
+  review: 'другая подпись к этой же картине: Фиолент, мыс Виноградный, ХМ 20х35 см, 2018 г.'
+
+- id: sevastopol-khersones-bazilika
+  title: Севастополь, Херсонес, базилика
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, Херсонес, базилика. ХМ 30х40см, 2009г.  .jpg
+
+- id: sevastopol-mys-nikolaevskiy
+  title: Севастополь, мыс Николаевский
+  material: холст, масло
+  size: 20×50 см
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, мыс Николаевский. ХМ 20х50 см, 2023г.   .jpg
+  review: 'другая подпись к этой же картине: Мыс Николаевский. Хм 20х50 см, 2023 г.'
+
+- id: sevastopol-plyazh-v-ushakovoy-balke
+  title: Севастополь, пляж в Ушаковой балке
+  material: холст, масло
+  size: 40×30 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь, пляж в Ушаковой балке. ХМ 40х30см, 2020г.   .jpg
+
+- id: sevastopol
+  title: Севастополь
+  material: холст, масло
+  size: 40×30 см
+  year: 2014
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь. ХМ 40х30 см, 2014 г.   .jpg
+
+- id: sevastopol-2
+  title: Севастополь
+  material: холст, масло
+  size: 40×30 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь. ХМ 40х30см. 2018г.   .JPG
+  review: 'другая подпись к этой же картине: У Памятника Затопленным кораблям. хМ 40х30 см, 2018 г.'
+
+- id: sevastopol-3
+  title: Севастополь
+  material: холст, масло
+  size: 35×40 см
+  year: 2022
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь. ХМ35х40см, 2022г.   .jpg
+  review: 'другая подпись к этой же картине: Севастопольские Чайки. ХМ 30х25 см 2024 г.'
+
+- id: sevastopol-khersones-bazilika-2
+  title: Севастополь. Херсонес, Базилика
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастополь.Херсонес, Базилика. ХМ 30х40см, 2021г.   .JPG
+
+- id: sevastopolskaya-bukhta-stoyanochnyy-yakor
+  title: Севастопольская бухта, стояночный якорь
+  material: холст, масло
+  size: 50×50 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастопольская бухта, стояночный якорь. ХМ 50х50 см, 2011 г.   .JPG
+
+- id: sevastopolskiy-mayak-na-myse-khersones
+  title: Севастопольский маяк на мысе Херсонес
+  material: холст, масло
+  size: 20×30 см
+  year: 2022
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Севастопольский маяк на мысе Херсонес. хМ 20х30см. 2022г..JPG
+
+- id: tumannyy-kolokol-nad-volnami
+  title: Туманный Колокол над волнами
+  material: холст, масло
+  size: 40×50 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Туманный Колокол над волнами. ХМ 40х50 см, 2009 г.   .JPG
+
+- id: tumannyy-kolokol-na-khersonese
+  title: Туманный колокол на Херсонесе
+  material: холст, масло
+  size: 30×40 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Туманный колокол на Херсонесе. ХМ 30х40 см, 20120г.   .JPG
+  review: год не указан или с опечаткой
+
+- id: tumannyy-kolokol-na-khersonese-2
+  title: Туманный колокол на Херсонесе
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Туманный колокол на Херсонесе. ХМ 30х40см, 2021г.  .JPG
+
+- id: tunnel-v-ushakovoy-balke
+  title: Туннель в Ушаковой балке
+  material: холст, масло
+  size: 40×30 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Туннель в Ушаковой балке. ХМ 40х30 см, 2015 г.   .jpg
+
+- id: ulitsa-pushkina
+  title: Улица Пушкина
+  material: холст, масло
+  size: 40×25 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Улица Пушкина. ХМ 40х25 см, 2015 г.   .jpg
+
+- id: fiolent-mesta-sily
+  title: Фиолент, места Силы
+  material: холст, масло
+  size: 100×90 см
+  year: 2013
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Фиолент , места Силы. ХМ 100х90 см, 2013 г.   .JPG
+
+- id: fiolent-mys-vinogradnyy-taynyy-khod-v-balaklavu
+  title: Фиолент, мыс ВиноградныЙ, тайный ход в Балаклаву
+  material: холст, масло
+  size: 40×50 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Фиолент, мыс ВиноградныЙ, тайный ход в Балаклаву. ХМ40х50см, 2021г.  .JPG
+
+- id: fiolentovskie-prostory
+  title: Фиолентовские Просторы
+  material: холст, масло
+  size: 40×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Фиолентовские Просторы. ХМ 40х40см, 2021 г.   .jpg
+
+- id: fiolentovskiy-kozel-pryzhok
+  title: Фиолентовский Козёл (прыжок)
+  material: холст, масло
+  size: null
+  year: 2019
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Фиолентовский Козёл (прыжок). ХМ ;0х30см. 2019г.   .JPG
+  review: размер не указан или с опечаткой
+
+- id: fiolentovskiy-mayak-samolet-sikorskogo
+  title: Фиолентовский маяк, самолёт Сикорского
+  material: холст, масло
+  size: null
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Фиолентовский маяк, самолёт Сикорского. Хм№0х40 см, 2015 г.  .jpg
+  review: размер не указан или с опечаткой
+
+- id: floksy-krymskie-gribochki
+  title: Флоксы, Крымские грибочки
+  material: холст, масло
+  size: 40×30 см
+  year: 2010
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Флоксы, Крымские грибочки. ХМ 40х30 см, 2010 г.   .JPG
+
+- id: khersones-bazilika
+  title: Херсонес, Базилика
+  material: холст, масло
+  size: 30×40 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, Базилика. ХМ 30х40 см, 2021 г.   .JPG
+
+- id: khersones-bazilika-2
+  title: Херсонес, Базилика
+  material: холст, масло
+  size: 30×40 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, Базилика. ХМ 30х40см, 2031г.   .JPG
+  review: год не указан или с опечаткой
+
+- id: khersones-vladimirskiy-sobor
+  title: Херсонес, Владимирский собор
+  material: холст, масло
+  size: 45×20 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, Владимирский собор. ХМ 45х20см, 2020г.   .JPG
+  review: 'возможно, та же картина, что и: Владимирский собор на Херсонесе'
+
+- id: khersones-vladimirskiy-sobor-2
+  title: Херсонес, Владимирский собор
+  material: холст, масло
+  size: 50×80 см
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, Владимирский собор. ХМ 50х80см 2018г.   .JPG
+  review: 'возможно, та же картина, что и: Владимирский собор на Херсонесе'
+
+- id: khersones-tumannyy-kolokol
+  title: Херсонес, Туманный Колокол
+  material: холст, масло
+  size: 30×40 см
+  year: 2010
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, Туманный Колокол. ХМ 30х40 мс, 2010 г.   .jpg
+
+- id: khersones-tumannyy-kolokol-2
+  title: Херсонес, туманный колокол
+  material: холст, масло
+  size: 40×30 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, туманный колокол. ХМ 40х30 см, 2017 г.   .jpg
+
+- id: khersones-yalik-tumannyy-kolokol
+  title: Херсонес, ялик, Туманный колокол
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонес, ялик, Туманный колокол. ХМ30х40см, 2009г.  .jpg
+
+- id: khersonesskie-delfiny
+  title: Херсонесские Дельфины
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Херсонесские Дельфины. ХМ 40х30см, 2009г.   .JPG
+
+- id: chembalo-vodolazka-mostki
+  title: Чембало, Водолазка, мостки
+  material: null
+  size: null
+  year: 2018
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Чембало, Водолазка, мостки. 2018 г.   .JPG
+  review: материал не указан; размер не указан или с опечаткой
+
+- id: chembalo
+  title: Чембало
+  material: холст, масло
+  size: 30×40 см
+  year: 2007
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Чембало. ХМ 30х40 см. 2007 г.   .JPG
+
+- id: chernoe-more-mys-ay-ya-shalanda
+  title: Чёрное море, мыс Ай-Я, шаланда
+  material: холст, масло
+  size: 30×40 см
+  year: 2020
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Чёрное море, мыс Ай-Я, шаланда. ХМ 30х40 см. 2020 г.  .JPG
+
+- id: chernoe-more-mys-ay-ya
+  title: Чёрное море, мыс Ай-я
+  material: холст, масло
+  size: 30×40 см
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Чёрное море, мыс Ай-я. ХМ 30х40 см.JPG
+  review: год не указан или с опечаткой
+
+- id: yalik-iz-uvolneniya
+  title: Ялик из увольнения
+  material: холст, масло
+  size: 50×70 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Ялик из увольнения. ХМ 50х70см, 2009г..jpg
+
+- id: yaliki-v-apollonovke
+  title: Ялики в Аполлоновке
+  material: холст, масло
+  size: 35×50 см
+  year: 2021
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ Ялики в Аполлоновке. ХМ 35х50 см. 2021 г.   .JPG
+
+- id: krym-chernomore
+  title: Крым, Черноморье
+  material: холст, масло
+  size: 14×14 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ в наличии/ Крым, Черноморье. ХМ 14х14см, 2025г.   .jpg
+
+- id: pl-varshavyanka-v-sevastopolskoy-bukhte
+  title: ПЛ Варшавянка в Севастопольской бухте
+  material: холст, масло
+  size: 50×70 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ в наличии/ ПЛ Варшавянка в Севастопольской бухте. ХМ 50х70 см, 2025 г.   .jpg
+
+- id: utrennyaya-rybalka-fiolent-chernoe-more
+  title: Утренняя рыбалка, Фиолент, Чёрное море
+  material: холст, масло
+  size: 32×16 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ в наличии/ Утренняя рыбалка, Фиолент, Чёрное море. ХМ 32х16см 2025г.  .jpg
+
+- id: shtormit-chernoe-more-pobeditel-stikhii
+  title: Штормит, Чёрное море, Победитель стихии
+  material: холст, масло
+  size: 40×50 см
+  year: 2025
+  categories: [sevastopol]
+  tags: [в наличии]
+  source: Севастополь/ в наличии/ Штормит, Чёрное море, Победитель стихии. ХМ 40х50см 2025г.   .jpg
+
+- id: mys-nikolaevskiy
+  title: Мыс Николаевский
+  material: холст, масло
+  size: 30×40 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/ мыс Николаевский. ХМ 30х40 см, 2017 г.   .jpg
+
+- id: imperatrskiy-delane-belvvil-na-nabarezhnoy-balaklavy
+  title: Императрский Деланэ-бельввиль на набарежной Балаклавы
+  material: холст, масло
+  size: 40×30 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Императрский  Деланэ-бельввиль на набарежной Балаклавы. ХМ 40х30см, 2008г.    .bmp
+
+- id: konstantinovskiy-ravelin-na-zakate
+  title: Константиновский равелин на закате
+  material: холст, масло
+  size: null
+  year: 2007
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Константиновский равелин на закате. ХМ 3-х40см, 2007г.   .jpg
+  review: размер не указан или с опечаткой
+
+- id: krym-bolshaya-sevastopolskaya-tropa
+  title: Крым, Большая Севастопольская тропа
+  material: холст, масло
+  size: 25×35 см
+  year: 2024
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Крым, Большая Севастопольская тропа. ХМ 25х35 см, 2024г.   .jpg
+
+- id: na-naberezhnoy-kornilova-3
+  title: На набережной Корнилова
+  material: холст, масло
+  size: 20×30 см
+  year: 2023
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/На набережной Корнилова. ХМ 20х30 см, 2023г.   .JPG
+
+- id: na-reyde-sevastopolya
+  title: На рейде Севастополя
+  material: холст, масло
+  size: 40×50 см
+  year: 2016
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/На рейде Севастополя. ХМ 40х50 см, 2016 г.   .jpg
+
+- id: nad-balaklavskoy-bukhtoy
+  title: Над Балаклавской бухтой
+  material: холст, масло
+  size: 30×40 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Над Балаклавской бухтой. ХМ 30х40см, 2009г.   .jpg
+
+- id: sapun-gora-mesto-ustanovki-znameni-pobedy-v-mae-1944g
+  title: Сапун-гора. Место установки Знамени Победы в мае 1944г
+  material: холст, масло
+  size: 40×30 см
+  year: 2017
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Сапун-гора. Место установки Знамени Победы в мае 1944г. ХМ 40х30 см. 2017 г.   .jpg
+
+- id: sevastopol-4
+  title: Севастополь
+  material: холст, масло
+  size: 40×30 см
+  year: 2009
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Севастополь. ХМ 40х30 см, 2009 г.   .JPG
+  review: 'другая подпись к этой же картине: С евастопольский памятник Затопленным Кораблям. ХМ 30х40см, 2006г.; другая подпись к этой же картине: СЕВАСТОПОЛЬ. ХМ 40х30 см, 2011 г.'
+
+- id: sevastopolskie-delfiny
+  title: Севастопольские Дельфины
+  material: холст, масло
+  size: 80×60 см
+  year: 2008
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Севастопольские Дельфины. ХМ 80х60 см, 2008 г.   .jpg
+
+- id: utrennya-rybalka-na-fiolente
+  title: Утрення рыбалка на фиоленте
+  material: холст, масло
+  size: 20×35 см
+  year: 2025
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Утрення рыбалка на фиоленте. ХМ 20х 35 см, 2025г.   .jpg
+
+- id: fiolent-800-stupenek
+  title: Фиолент. 800 ступенек
+  material: холст, масло
+  size: 30×40 см
+  year: 2011
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Фиолент.800 ступенек. ХМ 30х40см. 2011г.   .JPG
+
+- id: fiolentovskiy-mayak-na-myse-khersones
+  title: Фиолентовский маяк на мысе Херсонес
+  material: холст, масло
+  size: 30×40 см
+  year: 2015
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/Фиолентовский маяк на мысе Херсонес. ХМ 30х40 см, 2015 г.   .jpg
+
+- id: v-uvolnenie-mskh-08
+  title: В увольнение
+  material: null
+  size: null
+  year: null
+  categories: [sevastopol]
+  tags: []
+  source: Севастополь/в увольнение, мсх 08.bmp
+  review: материал не указан; размер не указан или с опечаткой; год не указан или с опечаткой; на фото впечатана подпись с телефоном
+
